@@ -16,6 +16,9 @@ init python:
     # A list of all fish
     full_fish = []
 
+    # state of the Journal
+    journal_state = []
+
 
     class FishSpot(object):
         """
@@ -60,6 +63,19 @@ init python:
 
             full_fish.append(self)
 
+    class JournalPage(object):
+        """
+        Represents the current state of an individual journal page.
+        """
+
+        def __init__(self, page_no, fish, found=False):
+                self.kind = "page"
+                self.page_no = page_no
+                self.fish = fish
+                self.found = found
+
+                journal_state.append(self)
+
 
     Lure(_("Worm"), _("A basic and effective worm"))
     Lure(_("Lure 2"), _("TBD 2"))
@@ -74,6 +90,12 @@ init python:
     FishSpot(_("Weeds"), _("Weeds desc"), 1)
     FishSpot(_("Open Water"), _("Open water desc"), 2)
 
+    # Fishing journal, starting with the cover
+    JournalPage(0, None, True)
+    idx = 1
+    for fish in full_fish:
+        JournalPage(idx, fish, found= not fish.is_special)
+        idx = idx + 1
 
 
 
@@ -106,8 +128,9 @@ label start:
 
 label fishing_loop:
     if fish_first_time:
-        npc "Placeholder open journal"
-        # jump journal
+        npc "Since this is your first time fishing, you open the journal"
+        $ fish_first_time = False
+        jump journal
     
     call screen fishing_spots(full_spots)
     $ fish_spot_idx = _return
@@ -119,9 +142,16 @@ label fishing_loop:
 
     
 label journal:
-    call screen sc_journal
+    $ page = 0
+    while page is not -1:
+        call screen sc_journal(page, journal_state)
+        $ page = _return
 
+    jump fishing_loop
+    
 
+label fish_game:
+    call screen sc_fish_game
 
 label ending:
     npc "We look forward to seeing what you create with Ren'Py. Have fun!"
