@@ -108,3 +108,12 @@ Appearance: A sole, brown mottled flatfish
 
 Lure: Worms, wiggler jigs
 
+## Danish Dorselfins (junk)
+
+Location: Docks
+
+"Discarded bag of a popular fish shaped candy, but from a different country"
+
+Appearance: A bag of totally not Swedish Fish
+
+Lure: Any
