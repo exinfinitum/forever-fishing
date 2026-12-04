@@ -28,7 +28,15 @@ Location: Anywhere except the ocean
 
 Appearance: A bass fish.
 
-Lures: Worms/insects.
+Lures: Worms/insects, crankbait.
+
+## Salmon (Normie)
+
+Location: Anywhere
+
+"Fish found everywhere in bodies of water, from small streams to oceans. Can be prepared many different ways for consumption, all of which are considered delicious in their own way."
+
+Lures: Worms, crankbait.
 
 ## Phish (Normie)
 
@@ -117,3 +125,23 @@ Location: Docks
 Appearance: A bag of totally not Swedish Fish
 
 Lure: Any
+
+## Fish flops (special)
+
+Location: Docks
+
+"A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."
+
+Appearance: A fish wearing flip-flops.
+
+Lures: Anything. Higher with worms.
+
+## Ghoti (special)
+
+Location: Weeds
+
+"While most laypeople would contend that this is not a fish, the general consensus of scientists is that this is, in fact, a fish. The fact that you caught this, that it is a living creature that dwells in water, and in fact exists due to enouGH wOmen in moTIon, proves that point."
+
+Appearance: A white fish with black text on it.
+
+Lures: Crankbait.
