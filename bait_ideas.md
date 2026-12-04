@@ -1,0 +1,63 @@
+# Fish types
+
+## Boot (Normie)
+
+Location: Anywhere
+
+"An old, water-worn piece of footwear. Useless, and definitely a questionable "booty". A garbage fish, if you could call it one. No doubt, a relic of an age when anglers were much more careless with their trash."
+
+Appearance: An old, decayed boot.
+
+Lures: Anything.
+
+## Bootfish (Normie)
+
+Location: Anywhere
+
+"An aquatic creature shaped like old footwear, and definitely not something to put on one's feet. Smells terrible though. Butchers love them, but not as food items."
+
+Appearance: A boot-shaped fish.
+
+Lures: Anything.
+
+## Bass (Normie)
+
+Location: Anywhere except the ocean
+
+"A common freshwater fish that is frequently caught for sport. Not known for its musical talents, nor any ability to make noise for that matter. What, did you think that this was some kind of instrument?"
+
+Appearance: A bass fish.
+
+Lures: Worms/insects.
+
+## Phish (Normie)
+
+Location: Weeds, maybe Ocean
+
+"Formally known as a phone fish. It is said that they lurk in places far away from others, and utilize their radio communication abilities to deceive people into handing over their personal information, which they then give to others unknown with nefarious intent. Those who have done so have found their money or identities stolen."
+
+Appearance: A fish shaped like an old corded phone, complete with cord.
+
+Lures: Anything shiny, preferably golden. Spoon/blade type lures. "Is said to be most attracted to spoon or blade type lures, because of their resemblance to coinage. Never underestimate a phish's appetite for money."
+
+## Soft shork (special?)
+
+Location: Ocean
+
+"A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form."
+
+Appearance: A blahaj.
+
+Lures: Crankbait. "Is said to be most attracted to small vials or pills; failing that, jerk or crank bait adequately suffices."
+
+## Turbofish (special)
+
+Location: Ocean
+
+"A fish with almost crustacean-like characteristics and rust-colored scales. Originally beloved by crafty women who have undertaken the measures of transformation, sadly most have been hunted to near extinction by wealthy men first for shady alternative money, and now for brain-melting slop."
+
+Appearance: A rust-colored crab-fish thing.
+
+Lures: Crankbait. "Is said to be most attracted to small vials or pills; failing that, jerk or crank bait adequately suffices."
+
+
