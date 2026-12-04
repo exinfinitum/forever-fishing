@@ -60,4 +60,12 @@ Appearance: A rust-colored crab-fish thing.
 
 Lures: Crankbait. "Is said to be most attracted to small vials or pills; failing that, jerk or crank bait adequately suffices."
 
+## Bluegill (normie)
 
+Location: Dock
+
+"This round bodied panfish is found in many freshwater ecosystems in the central and eastern United States. In gets its name from the deep blue spot on it gill cover. They come in many vibrant colors."
+
+Appearance: Small bluegill panfish
+
+Lures: Worms
