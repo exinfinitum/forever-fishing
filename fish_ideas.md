@@ -36,6 +36,8 @@ Location: Anywhere
 
 "Fish found everywhere in bodies of water, from small streams to oceans. Can be prepared many different ways for consumption, all of which are considered delicious in their own way."
 
+Appearance: An ordinary salmon fish.
+
 Lures: Worms, crankbait.
 
 ## Phish (Normie)
@@ -44,7 +46,7 @@ Location: Weeds, maybe Ocean
 
 "Formally known as a phone fish. It is said that they lurk in places far away from others, and utilize their radio communication abilities to deceive people into handing over their personal information, which they then give to others unknown with nefarious intent. Those who have done so have found their money or identities stolen."
 
-Appearance: A fish shaped like an old corded phone, complete with cord.
+Appearance: A fish shaped like an old corded phone, complete with cord. Either that or a login screen.
 
 Lures: Anything shiny, preferably golden. Spoon/blade type lures. "Is said to be most attracted to spoon or blade type lures, because of their resemblance to coinage. Never underestimate a phish's appetite for money."
 
