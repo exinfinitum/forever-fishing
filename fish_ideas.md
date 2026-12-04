@@ -69,3 +69,13 @@ Location: Dock
 Appearance: Small bluegill panfish
 
 Lures: Worms
+
+## Smelt, Common
+
+Location: Ocean
+
+"These small silvery fish a common in the North American Great Lakes. Some species live most of their lives in the ocean, retuning to freshwater to spawn"
+
+Appearance: a small bundle of smelt, silver dart like fish
+
+Lures: Net, spoons
