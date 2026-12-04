@@ -98,8 +98,8 @@ init python:
         idx = idx + 1
 
 
-
-define fish_first_time = True
+define journal_opened = False
+define current_journal_page = 0
 
 # Catch pool variables
 define fish_spot = 0
@@ -123,14 +123,13 @@ label start:
 
     return
 
-    
-    # Scene 3
 
 label fishing_loop:
-    if fish_first_time:
+    scene bg map
+
+    if not journal_opened:
         npc "Since this is your first time fishing, you open the journal"
-        $ fish_first_time = False
-        jump journal
+        call journal
     
     call screen fishing_spots(full_spots)
     $ fish_spot_idx = _return
@@ -140,14 +139,14 @@ label fishing_loop:
     jump ending
 
 
-    
 label journal:
-    $ page = 0
-    while page is not -1:
+    $ journal_opened = True
+    $ page = current_journal_page
+    while page != -1:
+        $ current_journal_page = page
         call screen sc_journal(page, journal_state)
         $ page = _return
-
-    jump fishing_loop
+    return
     
 
 label fish_game:

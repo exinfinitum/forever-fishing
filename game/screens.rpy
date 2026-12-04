@@ -230,48 +230,47 @@ style choice_button_text is default:
     properties gui.text_properties("choice_button")
 
 
-## Quick Menu screen ###########################################################
+## Bottom Bar screen ###########################################################
 ##
-## The quick menu is displayed in-game to provide easy access to the out-of-game
+## The bottom bar quick menu is displayed in-game to provide easy access to game
 ## menus.
 
-screen quick_menu():
+screen bb_menu():
 
     ## Ensure this appears on top of other screens.
     zorder 100
 
-    if quick_menu:
+    hbox:
+        style_prefix "bb"
+        style "bb_menu"
 
-        hbox:
-            style_prefix "quick"
-            style "quick_menu"
+        textbutton _("Journal") action Call("journal", from_current=True)
+        textbutton _("Save") action ShowMenu("save")
+        if renpy.variant("pc"):
+            ## The quit button is banned on iOS and unnecessary on Android and
+            ## Web.
+            textbutton _("Quit") action Quit(confirm=not main_menu)
 
-            textbutton _("Save") action ShowMenu('save')
-            textbutton _("Q.Save") action QuickSave()
-            textbutton _("Q.Load") action QuickLoad()
-            textbutton _("Prefs") action ShowMenu('preferences')
+        
 
 
-## This code ensures that the quick_menu screen is displayed in-game, whenever
+## This code ensures that the bb_menu screen is displayed in-game, whenever
 ## the player has not explicitly hidden the interface.
-define config.overlay_screens += [ "quick_menu" ]
+define config.overlay_screens += [ "bb_menu" ]
 
-default quick_menu = True
+style bb_menu is hbox
+style bb_button is default
+style bb_button_text is button_text
 
-style quick_menu is hbox
-style quick_button is default
-style quick_button_text is button_text
-
-style quick_menu:
-    xalign 0.5
+style bb_menu:
+    xalign 1.0
     yalign 1.0
 
-style quick_button:
-    properties gui.button_properties("quick_button")
+style bb_button:
+    properties gui.button_properties("bb_button")
 
-style quick_button_text:
-    properties gui.text_properties("quick_button")
-
+style bb_button_text:
+    properties gui.text_properties("bb_button")
 
 ################################################################################
 ## Main and Game Menu Screens
@@ -657,9 +656,6 @@ screen file_slots(title):
 
                     if config.has_autosave:
                         textbutton _("{#auto_page}A") action FilePage("auto")
-
-                    if config.has_quicksave:
-                        textbutton _("{#quick_page}Q") action FilePage("quick")
 
                     ## range(1, 10) gives the numbers from 1 to 9.
                     for page in range(1, 10):
@@ -1053,6 +1049,8 @@ screen fishing_spots(found_spots):
 
 # Used to inspect FishDex
 screen sc_journal(page, journal_state):
+    tag menu
+
     vbox:
         if journal_state[page].fish is None:
             text "this is the journal cover"
@@ -1104,7 +1102,15 @@ screen sc_catch_ultimate():
 screen sc_credits():
     pass
 
+screen modal_example():
+    modal True
 
+    frame:
+        xalign 0.5 ypos 50
+        textbutton "Close This Screen":
+            action Hide("modal_example")
+
+ 
 
 ################################################################################
 ## Additional screens
