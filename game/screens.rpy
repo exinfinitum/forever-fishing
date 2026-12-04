@@ -1047,27 +1047,29 @@ screen fishing_spots(found_spots):
                         xfill True
                         action Return(i.idx)
 
+
 # Used to inspect FishDex
 screen sc_journal(page, journal_state):
     tag menu
-
-    vbox:
-        if journal_state[page].fish is None:
-            text "this is the journal cover"
-        else:
-            text "this is journal page [page] about [journal_state[page].fish.name]"
-        
-        if page >= 1:
-            textbutton "Back" action Return(page-1)
-        else:
-            textbutton "Back" text_color "#888"
-        
-        if page < len(journal_state)-1:
-            textbutton "Forward" action Return(page+1)
-        else:
-            textbutton "Forward" text_color "#888"
-        
-        textbutton "Return" action Return(-1)
+    frame:
+        background "#664c28"
+        vbox:
+            if journal_state[page].fish is None:
+                text "this is the journal cover"
+            else:
+                text "this is journal page [page] about [journal_state[page].fish.name]"
+            
+            if page >= 1:
+                textbutton "Back" action Return(page-1)
+            else:
+                textbutton "Back" text_color "#888"
+            
+            if page < len(journal_state)-1:
+                textbutton "Forward" action Return(page+1)
+            else:
+                textbutton "Forward" text_color "#888"
+            
+            textbutton "Return" action Return(-1)
 
 # scene 5
 screen sc_lure():
