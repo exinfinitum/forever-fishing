@@ -70,7 +70,7 @@ Appearance: Small bluegill panfish
 
 Lures: Worms
 
-## Smelt, Common
+## Smelt, Common (Normie)
 
 Location: Ocean
 
