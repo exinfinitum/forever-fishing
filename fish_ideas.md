@@ -79,3 +79,32 @@ Location: Ocean
 Appearance: a small bundle of smelt, silver dart like fish
 
 Lures: Net, spoons
+
+## Bass, Guitar (junk)
+
+Location: Weeds
+
+"A waterlogged elecrtic bass. Found in the weeds as they softly played a smooth jazz bass line"
+
+Lure : Any
+
+## Sea Horse (Special)
+
+Location: Weeds
+
+"After leaving show business, Edward P. Horse took up snorkeling as a hobby"
+
+Appearance: A brown horse with a snorkel or scuba tank with fins on the hooves
+
+Lure: Carrot?
+
+## Sole (normie)
+
+Location: Ocean
+
+"These flatfish love to settle into the sand at the bottom of the ocean. It is one of the most overfished species in the world"
+
+Appearance: A sole, brown mottled flatfish
+
+Lure: Worms, wiggler jigs
+
