@@ -212,4 +212,8 @@ Lure: Any
 
 Location: Docks
 
-"Rusted old can. Littering is not cool. The fish don't have hands to pick it up"
+"Ah beans, and old rusty can. Littering is not cool. The fish don't have hands to pick it up"
+
+Appearance: A rusty can of beans
+
+Lure: Any
