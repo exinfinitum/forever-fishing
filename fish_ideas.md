@@ -197,3 +197,19 @@ Location: Ocean
 Appearance: Normal marlin, with blue/white(silver) contrast coloring. Mayby a wizards hat?
 
 Lure: Biggest one we got
+
+## Treasure Chest (Junk)
+
+Location: Ocean
+
+"An old pirates chest full of gold. Who needs gold? I want fish!"
+
+Appearnce: Chest with many doubloons
+
+Lure: Any
+
+## Tin Can (Junk)
+
+Location: Docks
+
+"Rusted old can. Littering is not cool. The fish don't have hands to pick it up"
