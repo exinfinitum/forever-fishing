@@ -45,7 +45,7 @@ define fish_lure = 0
 
 label start:
 
-    scene open-water
+    scene dock
 
     npc "Placeholder for scene 2 - intro"
 
@@ -73,7 +73,7 @@ label fishing_loop:
     
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"
-    
+
     jump ending
 
 
