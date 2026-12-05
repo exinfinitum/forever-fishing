@@ -7,11 +7,7 @@ define npc = Character("NPC")
 
 init python:
 
-    # put fish into locations
-    # TODO: programmatically generate this table from the fish definitions
-    catch_table = {
-        DOCK : [catchables[0], catchables[1], catchables[2], catchables[3], catchables[4]]
-    }
+    pass
 
 define journal_opened = False
 define current_journal_page = 0
@@ -47,9 +43,9 @@ label fishing_loop:
         npc "Since this is your first time fishing, you open the journal"
         call journal
     
-    call screen fishing_spots(full_spots)
+    call screen fishing_spots(all_spots)
     $ fish_spot_idx = _return
-    $ chosen_spot = full_spots[fish_spot_idx]
+    $ chosen_spot = all_spots[fish_spot_idx]
     
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"
