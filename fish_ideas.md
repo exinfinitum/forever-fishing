@@ -158,3 +158,42 @@ Appearance: White fish with red spots
 
 Lures: White bread, sweet corn
 
+## Puffer Fish (Normie)
+
+"This fish has beak-like teeth to chomp through the shells of slams, crabs, and other invertebrates. They puff up by rapidly swallowing water to get too big to eat."
+
+Appearance: Puffer fish inflated
+
+Lure: Thinking dull color lure, bronze or brown 
+
+Location: Weeds, Docks
+
+## Tiger Muskie (Normie)
+
+Location: Weeds
+
+"This quick growing predator is a hybrid of a Muskellunge and Northen Pike. Combining the strong feeding drive of the Pike with the size and power of a Muskie, Tiger Muskies are favored by sports fisherfolks for the diffuclty of the catch. "
+
+Appearance: A tiger muskie, maybe playing into the tiger striping style or colorway
+
+Lure: Spinner
+
+## Grass Carp (Normie)
+
+Location: Weeds
+
+"An herbivorous freshwater fish, Grass Carp laze about in the weeds as their prey is abundent and stuck in place. They have been used by New Zealand as aquatic weed control. Effective against Rock type"
+
+Appearance: Carp shapped silver fish. adding touches of green or grass texture for some whimsy
+
+Lure: Shiny Spinner
+
+## Marlin (Normie)
+
+Location: Ocean
+
+"A sleek bodied ocean predator, Marlin are able to reach speeds of up to 25 mph! Their dorsal fin is shaped like a sail. This helps reduce drag and steady their sword like bill when hunting."
+
+Appearance: Normal marlin, with blue/white(silver) contrast coloring. Mayby a wizards hat?
+
+Lure: Biggest one we got
