@@ -28,7 +28,7 @@ init python:
     JournalPage(0, None, True)
     idx = 1
     for fish in full_fish:
-        JournalPage(idx, fish, found= not fish.is_special)
+        JournalPage(idx, fish, found= fish.kind != SPECIAL)
         idx = idx + 1
 
 
@@ -74,7 +74,21 @@ label fishing_loop:
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"
 
-    jump ending
+    window hide  # Hide the window and quick menu while in game
+    $ bb_menu = False
+
+    call screen fishgame
+
+    $ bb_menu = True
+    window show
+
+    $ outcome = _return
+    if outcome:
+        npc "You caught the fish!"
+    else:
+        npc "It got away..."
+
+    jump fishing_loop
 
 
 label journal:
