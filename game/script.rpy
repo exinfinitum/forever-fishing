@@ -74,7 +74,21 @@ label fishing_loop:
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"
 
-    jump ending
+    window hide  # Hide the window and quick menu while in game
+    $ bb_menu = False
+
+    call screen fishgame
+
+    $ bb_menu = True
+    window show
+
+    $ outcome = _return
+    if outcome:
+        npc "You caught the fish!"
+    else:
+        npc "It got away..."
+
+    jump fishing_loop
 
 
 label journal:

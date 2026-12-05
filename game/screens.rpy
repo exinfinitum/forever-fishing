@@ -240,16 +240,17 @@ screen bb_menu():
     ## Ensure this appears on top of other screens.
     zorder 100
 
-    hbox:
-        style_prefix "bb"
-        style "bb_menu"
+    if bb_menu:
+        hbox:
+            style_prefix "bb"
+            style "bb_menu"
 
-        textbutton _("Journal") action Call("journal", from_current=True)
-        textbutton _("Save") action ShowMenu("save")
-        if renpy.variant("pc"):
-            ## The quit button is banned on iOS and unnecessary on Android and
-            ## Web.
-            textbutton _("Quit") action Quit(confirm=not main_menu)
+            textbutton _("Journal") action Call("journal", from_current=True)
+            textbutton _("Save") action ShowMenu("save")
+            if renpy.variant("pc"):
+                ## The quit button is banned on iOS and unnecessary on Android and
+                ## Web.
+                textbutton _("Quit") action Quit(confirm=not main_menu)
 
         
 
@@ -258,6 +259,7 @@ screen bb_menu():
 ## the player has not explicitly hidden the interface.
 define config.overlay_screens += [ "bb_menu" ]
 
+default bb_menu = True
 style bb_menu is hbox
 style bb_button is default
 style bb_button_text is button_text
