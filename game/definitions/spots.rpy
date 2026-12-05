@@ -18,6 +18,6 @@ init python:
 
             full_spots.append(self)
 
-    FishSpot(_("Dock"), _("Dock desc"), 0, Image("bg/dock.png"))
-    FishSpot(_("Weeds"), _("Weeds desc"), 1, Image("bg/weeds.png"))
-    FishSpot(_("Open Water"), _("Open water desc"), 2, Image("bg/open-water.png"))
+    DOCK = FishSpot(_("Dock"), _("Dock desc"), 0, Image("bg/dock.png"))
+    WEEDS = FishSpot(_("Weeds"), _("Weeds desc"), 1, Image("bg/weeds.png"))
+    OPEN_WATER = FishSpot(_("Open Water"), _("Open water desc"), 2, Image("bg/open-water.png"))
