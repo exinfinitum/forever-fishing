@@ -3,7 +3,6 @@ init python:
     # A list of all fish for the journal
     all_journal_fish = []
 
-    # consistent with constants in spots.rpy
     AREA_DOCKS = 0
     AREA_WEEDS = 1
     AREA_OCEAN = 2

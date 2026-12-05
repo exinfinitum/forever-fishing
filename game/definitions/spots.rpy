@@ -3,10 +3,6 @@ init python:
     # A list of available fishing spots
     all_spots = []
 
-    AREA_DOCKS = 0
-    AREA_WEEDS = 1
-    AREA_OCEAN = 2
-
     class FishSpot(object):
         """
         Represents a Fishing Spot
