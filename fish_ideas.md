@@ -147,3 +147,14 @@ Location: Weeds
 Appearance: A white fish with black text on it.
 
 Lures: Crankbait.
+
+## Koi (Normie)
+
+Locations: Docks
+
+"A beautiful red and white Kōhaku. One of the varieties of the carp specie that have been bred since the Middle Ages"
+
+Appearance: White fish with red spots
+
+Lures: White bread, sweet corn
+
