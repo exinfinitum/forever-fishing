@@ -1054,7 +1054,7 @@ screen fishing_spots(found_spots):
 screen sc_journal(page, journal_state):
     tag menu
     frame:
-        background "#664c28"
+        background "bg/journal.png"
         vbox:
             if journal_state[page].fish is None:
                 text "this is the journal cover"
