@@ -10,7 +10,24 @@ init python:
     # put fish into locations
     # TODO: programmatically generate this table from the fish definitions
     catch_table = {
-        DOCK : [catchables[0], catchables[1], catchables[2], catchables[3], catchables[4]]
+        FISHSPOT_DOCK : {
+            LURE_WORM: [
+                (FISH_BASS, 10), 
+                (FISH_SUNFISH, 20), 
+                (FISH_PIKE, 10), 
+                (JUNK_BOOT, 10)
+            ],
+            LURE_LURE2 : [
+                (FISH_BASS, 20), 
+                (FISH_SUNFISH, 20), 
+                (FISH_PIKE, 20), 
+                (JUNK_BOOT, 5)
+            ],
+            LURE_LURE3 : [
+                (FISH_SUNFISH, 10),
+                (FISH_DOCKSPECIAL, 10)
+            ]
+        }
     }
 
 define journal_opened = False
@@ -47,9 +64,9 @@ label fishing_loop:
         npc "Since this is your first time fishing, you open the journal"
         call journal
     
-    call screen fishing_spots(full_spots)
+    call screen fishing_spots(all_spots)
     $ fish_spot_idx = _return
-    $ chosen_spot = full_spots[fish_spot_idx]
+    $ chosen_spot = all_spots[fish_spot_idx]
     
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"

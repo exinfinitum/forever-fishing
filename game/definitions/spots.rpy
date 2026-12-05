@@ -1,7 +1,11 @@
 init python:
 
     # A list of available fishing spots
-    full_spots = []
+    all_spots = []
+
+    AREA_DOCKS = 0
+    AREA_WEEDS = 1
+    AREA_OCEAN = 2
 
     class FishSpot(object):
         """
@@ -16,8 +20,8 @@ init python:
             self.idx = idx
             self.bg_image = bg_image
 
-            full_spots.append(self)
+            all_spots.append(self)
 
-    DOCK = FishSpot(_("Dock"), _("Dock desc"), 0, Image("bg/dock.png"))
-    WEEDS = FishSpot(_("Weeds"), _("Weeds desc"), 1, Image("bg/weeds.png"))
-    OPEN_WATER = FishSpot(_("Open Water"), _("Open water desc"), 2, Image("bg/open-water.png"))
+    FISHSPOT_DOCK = FishSpot(_("Dock"), _("Dock desc"), AREA_DOCKS, Image("bg/dock.png"))
+    FISHSPOT_WEEDS = FishSpot(_("Weeds"), _("Weeds desc"), AREA_OCEAN, Image("bg/weeds.png"))
+    FISHSPOT_OPENWATER = FishSpot(_("Open Water"), _("Open water desc"), AREA_WEEDS, Image("bg/open-water.png"))

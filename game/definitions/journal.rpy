@@ -19,6 +19,6 @@ init python:
     # The index is used in the journal screen to navigate between pages
     JournalPage(0, None, True)
     idx = 1
-    for fish in full_fish:
-        JournalPage(idx, fish, found= fish.kind != SPECIAL)
+    for fish in all_journal_fish:
+        JournalPage(idx, fish, found= fish.kind != TYPE_SPECIAL)
         idx = idx + 1
