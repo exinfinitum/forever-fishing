@@ -7,30 +7,7 @@ define npc = Character("NPC")
 
 init python:
 
-    # state of the Journal
-    journal_state = []
-
-
-    class JournalPage(object):
-        """
-        Represents the current state of an individual journal page.
-        """
-
-        def __init__(self, page_no, fish, found=False):
-                self.kind = "page"
-                self.page_no = page_no
-                self.fish = fish
-                self.found = found
-
-                journal_state.append(self)
-
-    # Fishing journal, starting with the cover
-    JournalPage(0, None, True)
-    idx = 1
-    for fish in full_fish:
-        JournalPage(idx, fish, found= fish.kind != SPECIAL)
-        idx = idx + 1
-
+    pass
 
 define journal_opened = False
 define current_journal_page = 0
@@ -38,7 +15,6 @@ define current_journal_page = 0
 # Catch pool variables
 define fish_spot_idx = 0
 define fish_lure = 0
-
 
 
 # The game starts here.
@@ -88,6 +64,8 @@ label fishing_loop:
     else:
         npc "It got away..."
 
+    # TODO: while the final fish isn't caught, loop
+    # else, jump to the ending sequence
     jump fishing_loop
 
 
