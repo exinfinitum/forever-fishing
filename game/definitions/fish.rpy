@@ -2,22 +2,43 @@ init python:
 
     # A list of all fish
     full_fish = []
+    catchables = []
+
+    NORMIE = 0
+    SPECIAL = 1
 
     class Fish(object):
         """
         Represents a catchable Fish
         """
 
-        def __init__(self, name, desc, exp, is_special=False):
-            self.kind = "fish"
+        def __init__(self, name, desc, kind, exp, img):
             self.name = name
             self.desc = desc
+            self.kind = kind
             self.exp = exp
-            self.is_special = is_special
+            self.img = img
 
             full_fish.append(self)
+            catchables.append(self)
 
-    Fish(_("Sunfish"), _("TBD 1"), 10)
-    Fish(_("Bass"), _("TBD 2"), 10)
-    Fish(_("Pike"), _("TBD 3"), 10)
-    Fish(_("Dock Special"), _("TBD 4"), 10, True)
+    Fish(_("Sunfish"), _("TBD 1"), NORMIE, 10, Image("fish/taiyaki.png"))
+    Fish(_("Bass"), _("TBD 2"), NORMIE, 10, Image("fish/taiyaki.png"))
+    Fish(_("Pike"), _("TBD 3"), NORMIE, 10, Image("fish/taiyaki.png"))
+
+    Fish(_("Dock Special"), _("TBD 4"), SPECIAL, 10, Image("fish/mysteryfish.png"))
+
+    class Junk(object):
+        """
+        Represents other catchables
+        """
+
+        def __init__(self, name, desc, img):
+            self.name = name
+            self.desc = desc
+            self.img = img
+
+            catchables.append(self)
+    
+    Junk("Boot", "Boot desc", Image("fish/taiyaki.png"))
+

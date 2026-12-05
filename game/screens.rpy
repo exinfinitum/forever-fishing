@@ -1059,7 +1059,12 @@ screen sc_journal(page, journal_state):
             if journal_state[page].fish is None:
                 text "this is the journal cover"
             else:
-                text "this is journal page [page] about [journal_state[page].fish.name]"
+                $ fish_obj = journal_state[page].fish
+                text "this is journal page [page] about [fish_obj.name]"
+                vbox:
+                    add fish_obj.img xsize 400 ysize 300
+                    text "[fish_obj.desc]"
+
             
             if page >= 1:
                 textbutton "Back" action Return(page-1)

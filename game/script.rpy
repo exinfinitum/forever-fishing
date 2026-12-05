@@ -28,7 +28,7 @@ init python:
     JournalPage(0, None, True)
     idx = 1
     for fish in full_fish:
-        JournalPage(idx, fish, found= not fish.is_special)
+        JournalPage(idx, fish, found= fish.kind != SPECIAL)
         idx = idx + 1
 
 
