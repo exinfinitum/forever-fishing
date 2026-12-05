@@ -31,7 +31,7 @@ init python:
     Fish(_("Bass"), _("TBD 2"), NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
     Fish(_("Pike"), _("TBD 3"), NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
 
-    Fish(_("Dock Special"), _("TBD 4"), SPECIAL, 10, Image("fish/mysteryfish.png"))
+    Fish(_("Dock Special"), _("TBD 4"), SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png"))
 
     class Junk(object):
         """
