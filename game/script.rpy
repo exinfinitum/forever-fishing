@@ -7,28 +7,7 @@ define npc = Character("NPC")
 
 init python:
 
-    # put fish into locations
-    # TODO: programmatically generate this table from the fish definitions
-    catch_table = {
-        FISHSPOT_DOCK : {
-            LURE_WORM: [
-                (FISH_BASS, 10), 
-                (FISH_SUNFISH, 20), 
-                (FISH_PIKE, 10), 
-                (JUNK_BOOT, 10)
-            ],
-            LURE_LURE2 : [
-                (FISH_BASS, 20), 
-                (FISH_SUNFISH, 20), 
-                (FISH_PIKE, 20), 
-                (JUNK_BOOT, 5)
-            ],
-            LURE_LURE3 : [
-                (FISH_SUNFISH, 10),
-                (FISH_DOCKSPECIAL, 10)
-            ]
-        }
-    }
+    pass
 
 define journal_opened = False
 define current_journal_page = 0
