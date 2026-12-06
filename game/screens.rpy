@@ -245,12 +245,12 @@ screen bb_menu():
             style_prefix "bb"
             style "bb_menu"
 
-            textbutton _("Journal") action Call("journal", from_current=True)
-            textbutton _("Save") action ShowMenu("save")
+            textbutton _("{b}Journal") action Call("journal", from_current=True) text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
+            textbutton _("{b}Save") action ShowMenu("save") text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
             if renpy.variant("pc"):
                 ## The quit button is banned on iOS and unnecessary on Android and
                 ## Web.
-                textbutton _("Quit") action Quit(confirm=not main_menu)
+                textbutton _("{b}Quit") action Quit(confirm=not main_menu) text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
 
         
 
@@ -285,42 +285,45 @@ style bb_button_text:
 
 screen navigation():
 
+    textbutton _("") action Start(): # clickable "YES" to start game!
+        # background "#fff"
+        xpos 1395
+        ypos 135
+        xsize 150
+        ysize 80
+
     vbox:
         style_prefix "navigation"
 
         xpos gui.navigation_xpos
-        yalign 0.5
+        yalign 0.1
 
         spacing gui.navigation_spacing
 
-        if main_menu:
+        if not main_menu:
 
-            textbutton _("Start") action Start()
+            textbutton _("{b}Save") action ShowMenu("save") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
-        else:
+        textbutton _("{b}Load") action ShowMenu("load") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
-            textbutton _("Save") action ShowMenu("save")
-
-        textbutton _("Load") action ShowMenu("load")
-
-        textbutton _("Preferences") action ShowMenu("preferences")
+        textbutton _("{b}Preferences") action ShowMenu("preferences") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
         if not main_menu:
 
-            textbutton _("Main Menu") action MainMenu()
+            textbutton _("{b}Main Menu") action MainMenu() text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
-        textbutton _("About") action ShowMenu("about")
+        textbutton _("{b}About") action ShowMenu("about") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
+            textbutton _("{b}Help") action ShowMenu("help") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
         if renpy.variant("pc"):
 
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
-            textbutton _("Quit") action Quit(confirm=not main_menu)
+            textbutton _("{b}Quit") action Quit(confirm=not main_menu) text_color "#fff" text_outlines [ (1, "#000", 0, 0) ] # TODO: move textbutton action to custom location: "NO" (STRETCH: with splash_no.png first?)
 
 
 style navigation_button is gui_button
@@ -377,7 +380,7 @@ style main_menu_frame:
     xsize 420
     yfill True
 
-    background "gui/overlay/main_menu.png"
+    # background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
     xalign 1.0
