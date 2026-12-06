@@ -48,7 +48,7 @@ init python:
         _("Bass"), 
         _("A common freshwater fish that is frequently caught for sport. Not known for its musical talents, nor any ability to make noise for that matter. What, did you think that this was some kind of instrument?"), 
         TYPE_NORMIE, 
-        10, 
+        20, 
         [AREA_DOCKS], 
         Image("fish/bass.png"), 
         int(716*0.75), 
@@ -69,7 +69,7 @@ init python:
         _("Fish Flops"), 
         _("A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."), 
         TYPE_SPECIAL, 
-        10, 
+        30, 
         [AREA_DOCKS], 
         Image("fish/mysteryfish.png")
     )
@@ -80,7 +80,7 @@ init python:
         _("Grass Carp"), 
         _("An herbivorous freshwater fish, Grass Carp laze about in the weeds as their prey is abundent and stuck in place. They have been used by New Zealand as aquatic weed control. Effective against Rock type"), 
         TYPE_NORMIE, 
-        10, 
+        20, 
         [AREA_WEEDS], 
         Image("fish/taiyaki.png")
     )
@@ -88,7 +88,7 @@ init python:
         _("Tiger Muskie"), 
         _("This quick growing predator is a hybrid of a Muskellunge and Northen Pike. Combining the strong feeding drive of the Pike with the size and power of a Muskie, Tiger Muskies are favored by sports fisherfolks for the difficulty of the catch."), 
         TYPE_NORMIE, 
-        10, 
+        30, 
         [AREA_WEEDS], 
         Image("fish/taiyaki.png")
     )
@@ -96,7 +96,7 @@ init python:
         _("Puffer Fish"), 
         _("This fish has beak-like teeth to chomp through the shells of slams, crabs, and other invertebrates. They puff up by rapidly swallowing water to get too big to eat."), 
         TYPE_NORMIE, 
-        10, 
+        20, 
         [AREA_WEEDS], 
         Image("fish/taiyaki.png")
     )
@@ -105,7 +105,7 @@ init python:
         _("Sea Horse"), 
         _("After leaving show business, Edward P. Horse took up snorkeling as a hobby."), 
         TYPE_SPECIAL, 
-        10, 
+        100, 
         [AREA_WEEDS], 
         Image("fish/mysteryfish.png")
     )
@@ -117,7 +117,7 @@ init python:
         _("Sole"), 
         _("These flatfish love to settle into the sand at the bottom of the ocean. It is one of the most overfished species in the world"), 
         TYPE_NORMIE, 
-        10, 
+        50, 
         [AREA_OPEN_WATER], 
         Image("fish/sole.png"),
         int(1139*0.40),
@@ -127,7 +127,7 @@ init python:
         _("Marlin"), 
         _("A sleek bodied ocean predator, Marlin are able to reach speeds of up to 25 mph! Their dorsal fin is shaped like a sail. This helps reduce drag and steady their sword like bill when hunting."), 
         TYPE_NORMIE, 
-        10, 
+        100, 
         [AREA_OPEN_WATER], 
         Image("fish/taiyaki.png")
     )
@@ -146,7 +146,7 @@ init python:
         _("Turbofish"), 
         _("A fish with almost crustacean-like characteristics and rust-colored scales. Originally beloved by crafty women who have undertaken the measures of transformation, sadly most have been hunted to near extinction by wealthy men first for shady alternative money, and now for brain-melting slop."), 
         TYPE_SPECIAL, 
-        10, 
+        100, 
         [AREA_OPEN_WATER], 
         Image("fish/turbofish.png"),
         int(1920*0.15),
