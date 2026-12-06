@@ -60,7 +60,9 @@ init python:
         TYPE_NORMIE, 
         10, 
         [AREA_DOCKS], 
-        Image("fish/koi.png")
+        Image("fish/koi.png"),
+        int(899*0.60),
+        int(733*0.60)
     )
     # Special
     FISH_FISH_FLOPS = Fish( # TODO: image req'd
@@ -117,7 +119,9 @@ init python:
         TYPE_NORMIE, 
         10, 
         [AREA_OPEN_WATER], 
-        Image("fish/sole.png")
+        Image("fish/sole.png"),
+        int(1139*0.40),
+        int(769*0.40)
     )
     FISH_MARLIN = Fish( # TODO: image req'd
         _("Marlin"), 
@@ -133,7 +137,9 @@ init python:
         TYPE_NORMIE, 
         10, 
         [AREA_OPEN_WATER], 
-        Image("fish/smelt.png")
+        Image("fish/smelt.png"),
+        int(1493*0.25),
+        int(532*0.25)
     )
     # Special
     FISH_TURBO = Fish(
@@ -142,7 +148,9 @@ init python:
         TYPE_SPECIAL, 
         10, 
         [AREA_OPEN_WATER], 
-        Image("fish/turbofish.png")
+        Image("fish/turbofish.png"),
+        int(1920*0.15),
+        int(1080*0.15)
     )
     
     # Junk
