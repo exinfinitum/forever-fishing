@@ -19,8 +19,8 @@ init python:
             all_spots.append(self)
 
     FISHSPOT_DOCK = FishSpot(_("Dock"), _("TODO Dock desc req'd"), AREA_DOCKS, Image("bg/dock.png"))
-    FISHSPOT_WEEDS = FishSpot(_("Weeds"), _("TODO Weeds desc req'd"), AREA_OPEN_WATER, Image("bg/weeds.png"))
-    FISHSPOT_OPENWATER = FishSpot(_("Open Water"), _("TODO Open Water desc req'd"), AREA_WEEDS, Image("bg/open-water.png"))
+    FISHSPOT_WEEDS = FishSpot(_("Weeds"), _("TODO Weeds desc req'd"), AREA_WEEDS, Image("bg/weeds.png"))
+    FISHSPOT_OPENWATER = FishSpot(_("Open Water"), _("TODO Open Water desc req'd"), AREA_OPEN_WATER, Image("bg/open-water.png"))
 
     # put fish into locations
     # TODO: programmatically generate this table from the fish definitions
@@ -29,17 +29,16 @@ init python:
             LURE_WORM: [
                 (FISH_BASS, 10), 
                 (FISH_BLUEGILL, 20), 
-                (FISH_KOI, 10),
-                (JUNK_BOOT, 10)
+                (FISH_KOI, 10)
             ],
-            LURE_HOOK : [
+            LURE_CRANKBAIT : [
                 (FISH_BASS, 20), 
                 (FISH_BLUEGILL, 20), 
                 (FISH_KOI, 20),
                 (JUNK_BOOT, 5)
             ],
-            LURE_CRANKBAIT : [
-                (FISH_BLUEGILL, 10),
+            LURE_HOOK : [
+                (JUNK_BOOT, 8),
                 (FISH_FISH_FLOPS, 10)
             ]
         },
