@@ -28,8 +28,8 @@ init python:
                 all_journal_fish.append(self)
 
     # Normie fish
-    FISH_SUNFISH = Fish(_("Sunfish"), _("TBD 1"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
-    FISH_BASS = Fish(_("Bass"), _("TBD 2"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
+    FISH_SUNFISH = Fish(_("Sunfish"), _("TBD 1"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/sunfish.png"))
+    FISH_BASS = Fish(_("Bass"), _("TBD 2"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/bass.png"))
     FISH_PIKE = Fish(_("Pike"), _("TBD 3"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
 
     # Special fish
@@ -61,7 +61,7 @@ init python:
                     TYPE_JUNK,
                     1,
                     [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN],
-                    Image("fish/taiyaki.png")
+                    Image("fish/boot.png")
                 ) 
     Fish(
         _("Bass"),
@@ -98,6 +98,14 @@ init python:
     Fish(
         _("Bucket"),
         _("An abandoned metal bucket, probably once used to hold fish. If only it was full of fish..."),
+        TYPE_JUNK,
+        1,
+        [AREA_DOCKS],
+        Image("fish/taiyaki.png")
+    )
+    Fish(
+        _("Phishing scam"),
+        _("Your credit card has been compromised! As a precaution, we've locked your credit card. Please call 419-555-6969 and tell the operator your bank account number, PIN, password, full name, date of birth, social security number, and mother's maiden name."),
         TYPE_JUNK,
         1,
         [AREA_DOCKS],
