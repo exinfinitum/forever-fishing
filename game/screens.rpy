@@ -1137,7 +1137,9 @@ screen sc_lures(all_lures):
         xalign .5
         ysize 485
         ypos 30
+        text "{size=30}{b}Select lure{/b}"
         viewport:
+            ypos 25
             vbox:
                 for i in all_lures:
                     textbutton _(i.name):
