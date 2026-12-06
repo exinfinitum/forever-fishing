@@ -39,7 +39,7 @@ init python:
                 (JUNK_FISH_CRACKER, 5)
             ],
             LURE_HOOK : [
-                (JUNK_BOOT, 8),
+                (JUNK_BOOT, 5),
                 (FISH_FISH_FLOPS, 10)
             ]
         },
@@ -82,7 +82,7 @@ init python:
             ],
             LURE_CRANKBAIT: [
                 (FISH_TURBO, 10),
-                (JUNK_PHISH, 10)
+                (JUNK_PHISH, 5)
             ]
         }
     }
