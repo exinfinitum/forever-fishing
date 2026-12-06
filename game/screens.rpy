@@ -1077,18 +1077,40 @@ style help_label_text:
 ## TBD on how many customs we really need
 
 # Used to select fishing locations
-screen sc_fishing_spots(found_spots): 
-    frame:
-        xsize 640
-        xalign .5
-        ysize 485
-        ypos 30
-        viewport:
-            vbox:
-                for i in found_spots:
-                    textbutton _(i.name):
-                        xfill True
-                        action Return(i.idx)
+screen sc_fishing_spots(found_spots):
+    for i in found_spots:
+        if i.name == "Dock":
+            textbutton _("") action Return(i.idx):
+                # background "#000"
+                xpos 900
+                ypos 720
+                xsize 420
+                ysize 100
+        if i.name == "Weeds":
+            textbutton _("") action Return(i.idx):
+                # background "#000"
+                xpos 1150
+                ypos 230
+                xsize 500
+                ysize 100
+        if i.name == "Open Water":
+            textbutton _("") action Return(i.idx):
+                # background "#000"
+                xpos 50
+                ypos 720
+                xsize 550
+                ysize 100
+    # frame:
+    #     xsize 640
+    #     xalign .5
+    #     ysize 485
+    #     ypos 30
+    #     viewport:
+    #         vbox:
+    #             for i in found_spots:
+    #                 textbutton _(i.name):
+    #                     xfill True
+    #                     action Return(i.idx)
 
 # Used to select fishing lure
 screen sc_lures(all_lures): 
