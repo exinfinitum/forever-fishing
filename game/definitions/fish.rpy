@@ -67,8 +67,8 @@ init python:
     # Special
     FISH_FISH_FLOPS = Fish(
         _("Fish Flops"), 
-        _("A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."), 
-        TYPE_SPECIAL, 
+        _("Two fish that look like they can fit on your feet. Somehow, the fish just refuse to stay separated, even on land, and that is why you caught both of them at the same time. They always seem to move in perfect synchronicity."),
+        TYPE_SPECIAL,
         30, 
         [AREA_DOCKS], 
         Image("fish/fishflops.png"),
@@ -90,7 +90,7 @@ init python:
     )
     FISH_MUSKIE = Fish(
         _("Tiger Muskie"), 
-        _("This quick growing predator is a hybrid of a Muskellunge and Northen Pike. Combining the strong feeding drive of the Pike with the size and power of a Muskie, Tiger Muskies are favored by sports fisherfolks for the difficulty of the catch."), 
+        _("This quick growing predator is a hybrid of a Muskellunge and Northen Pike. Combining the strong feeding drive of the Pike with the size and power of a Muskie, they are favored by sports fisherfolks for the challenge."),
         TYPE_NORMIE, 
         30, 
         [AREA_WEEDS], 
@@ -111,7 +111,7 @@ init python:
     # Special
     FISH_GHOTI = Fish(
         _("Ghoti"),
-        _("While most laypeople would contend that this is not a fish, the general consensus of scientists is that this is, in fact, a fish. The fact that you caught this, that it is a living creature that dwells in water, and in fact exists due to enouGH wOmen in moTIon, proves that point."), 
+        _("While most laypeople would contend that this is not a fish, the general consensus of scientists is that this is, in fact, a fish. The fact that you caught this proves that point."),
         TYPE_SPECIAL, 
         10,
         [AREA_WEEDS], 
@@ -163,7 +163,7 @@ init python:
     # Special
     FISH_TURBO = Fish(
         _("Turbofish"), 
-        _("A fish with almost crustacean-like characteristics and rust-colored scales. Originally beloved by crafty women who have undertaken the measures of transformation, sadly most have been hunted to near extinction by wealthy men first for shady alternative money, and now for brain-melting slop."), 
+        _("A fish with crustacean-like characteristics and rust-colored scales. A widely beloved fish, sadly, hunted to near extinction by wealthy men first for shady alternative money, and now for brain-melting slop."),
         TYPE_SPECIAL, 
         100, 
         [AREA_OPEN_WATER], 
@@ -175,7 +175,7 @@ init python:
     # Junk
     Fish(
         _("Shonk"),
-        _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form. Despite technically being a plush toy, most people treat it as not only alive, but a valued member of one's found family."),
+        _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form."),
         TYPE_JUNK,
         1,
         [AREA_OPEN_WATER],
@@ -239,11 +239,9 @@ init python:
     )
     Fish(
         _("Phishing scam"),
-        _("Your credit card has been compromised! As a precaution, we've locked your credit card. Please call 419-555-6969 and tell the operator your bank account number, PIN, password, full name, date of birth, social security number, and mother's maiden name."),
+        _("Your credit card has been compromised! Please call 419-555-6969 and tell the operator your bank account number, PIN, password, full name, date of birth, social security number, and mother's maiden name."),
         TYPE_JUNK,
         1,
         [AREA_DOCKS],
         Image("fish/taiyaki.png") # TODO: image req'd
     )
-
-    
