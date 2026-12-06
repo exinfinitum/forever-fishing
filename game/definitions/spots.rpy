@@ -44,11 +44,15 @@ init python:
         },
         FISHSPOT_WEEDS: {
             LURE_WORM: [
-                (FISH_PUFFER, 10)
+                (FISH_PUFFER, 10),
+                (JUNK_FISH_CRACKER, 5),
+                (JUNK_SEAWEED, 5)
             ],
             LURE_SHINY_SPINNER: [
                 (FISH_CARP, 10),
-                (FISH_MUSKIE, 10)
+                (FISH_MUSKIE, 10),
+                (JUNK_FISH_CRACKER, 5),
+                (JUNK_SEAWEED, 5)
             ],
             LURE_CARROT: [
                 (FISH_GHOTI, 10)
@@ -57,11 +61,13 @@ init python:
         FISHSPOT_OPENWATER: {
             LURE_WORM: [
                 (FISH_SOLE, 10),
-                (FISH_SMELT, 10)
+                (FISH_SMELT, 10),
+                (JUNK_PHISH, 10)
             ],
             LURE_WIGGLER_JIG: [
                 (FISH_SOLE, 10),
-                (FISH_MARLIN, 10)
+                (FISH_MARLIN, 10),
+                (JUNK_PHISH, 5)
             ],
             LURE_CRANKBAIT: [
                 (FISH_TURBO, 10)
