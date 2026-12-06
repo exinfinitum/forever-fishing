@@ -163,16 +163,22 @@ label fishing_loop:
         jump fishing_loop
     
     $ bb_menu = False
-
+    stop music
     call fish_minigame(fish_attempt, player.exp, player.change) from _call_fish_minigame
-
     $ bb_menu = True
     
     $ outcome = _return
 
     if type(outcome) is Fish:
         $ (new_lure, new_loc) = player.handle_outcome(outcome, all_lures)
-        
+
+        if player.change == 1:
+            play music "bg_loop_1.wav" fadein 0.5 loop volume 0.5
+        elif player.change == 2:
+            play music "bg_loop_2.wav" fadein 0.5 loop volume 0.5   
+        else:
+            play music "bg_loop_0.wav" fadein 0.5 loop volume 0.5
+    
         npc "You caught the [outcome.name]"
         call screen sc_catch(outcome, player.change)
         

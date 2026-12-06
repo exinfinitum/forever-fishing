@@ -50,9 +50,9 @@ init python:
     TRIGGERS_RAND = [KEY_UP_RAND, KEY_DOWN_RAND, KEY_LEFT_RAND, KEY_RIGHT_RAND]
 
     LOGIC_JUNK = FishLogic(5, 1.0, 1.0, TRIGGERS)
-    LOGIC_EASY = FishLogic(13, 0.7, 0.7, TRIGGERS)
-    LOGIC_MEDIUM = FishLogic(20, 0.7, 0.7, TRIGGERS+TRIGGERS_FLIP)
-    LOGIC_HARD = FishLogic(25, 0.5, 0.5, TRIGGERS_RAND)
+    LOGIC_EASY = FishLogic(13, 1.0, 1.0, TRIGGERS)
+    LOGIC_MEDIUM = FishLogic(20, 0.9, 0.9, TRIGGERS+TRIGGERS_FLIP)
+    LOGIC_HARD = FishLogic(25, 0.7, 0.7, TRIGGERS_RAND)
 
 
 label fish_minigame(fish_attempt, player_exp, change):
@@ -65,17 +65,22 @@ label fish_minigame(fish_attempt, player_exp, change):
     else:
         show rodreel_0
     
+    # ACTION!
+    play music battle volume 0.5 loop
+    play sound action
+    $ renpy.pause(2, hard=True)
+
     $ outcome = 1
     $ num_hit = 0
     $ num_miss = 0
     $ allowed_misses = 2
 
-    if fish_attempt.exp < 10:
+    if fish_attempt.kind == TYPE_JUNK:
         $ fish_logic = LOGIC_JUNK
-    elif fish_attempt.exp < 25:
-        $ fish_logic = LOGIC_EASY
     elif fish_attempt.kind == TYPE_SPECIAL:
         $ fish_logic = LOGIC_HARD
+    elif fish_attempt.exp < 25:
+        $ fish_logic = LOGIC_EASY
     else:
         $ fish_logic = LOGIC_MEDIUM
 
@@ -98,6 +103,7 @@ label fish_minigame(fish_attempt, player_exp, change):
             $ num_miss += 1
         $ rand_idx = renpy.random.randint(0,3)
 
+    stop music
     if change == 3:
         hide rodreel_3
     elif change == 2:
@@ -149,23 +155,23 @@ screen fish_qte_keyboard:
     # false is the condition if the timer runs out - and this will be reached if the user doesn't get hit the key on time
 
     # TODO sfx for hit vs miss
-    key trigger_key action (Return(1))
+    key trigger_key action (Play("sound", "audio/sfx/splash-001.wav"), Return(1))
     if trigger_key == "K_UP":
-        key "K_DOWN" action (Return(0))
-        key "K_LEFT" action (Return(0))
-        key "K_RIGHT" action (Return(0))
+        key "K_DOWN" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_LEFT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_RIGHT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
     elif trigger_key == "K_DOWN":
-        key "K_UP" action (Return(0))
-        key "K_LEFT" action (Return(0))
-        key "K_RIGHT" action (Return(0))
+        key "K_UP" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_LEFT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_RIGHT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
     elif trigger_key == "K_LEFT":
-        key "K_UP" action (Return(0))
-        key "K_DOWN" action (Return(0))
-        key "K_RIGHT" action (Return(0))
+        key "K_UP" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_DOWN" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_RIGHT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
     elif trigger_key == "K_RIGHT":
-        key "K_UP" action (Return(0))
-        key "K_DOWN" action (Return(0))
-        key "K_LEFT" action (Return(0))
+        key "K_UP" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_DOWN" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
+        key "K_LEFT" action (Play("sound", "audio/sfx/splash-002.wav"), Return(0))
     
     vbox:
         xalign x_align
