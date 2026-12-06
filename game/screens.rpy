@@ -1049,6 +1049,22 @@ screen fishing_spots(found_spots):
                         xfill True
                         action Return(i.idx)
 
+# Used to select fishing lure
+screen sc_lures(all_lures): 
+    tag menu
+
+    frame:
+        xsize 640
+        xalign .5
+        ysize 485
+        ypos 30
+        viewport:
+            vbox:
+                for i in all_lures:
+                    textbutton _(i.name):
+                        xfill True
+                        action Return(i)
+
 
 # Used to inspect FishDex
 screen sc_journal(page, journal_state):

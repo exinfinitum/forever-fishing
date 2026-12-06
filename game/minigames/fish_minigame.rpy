@@ -57,7 +57,7 @@ init python:
 
 label fish_minigame(fish_attempt, player_exp):
     image rodreel = Image("images/rodreel.png") 
-    scene rodreel
+    show rodreel
     
     $ outcome = 1
     $ num_hit = 0
@@ -76,7 +76,7 @@ label fish_minigame(fish_attempt, player_exp):
     $ seq_num = fish_logic.seq_num
     $ react_time = fish_logic.react_time
     $ max_time = fish_logic.max_time
-    $ rand_idx = renpy.random.randint(0,len(fish_logic.triggers))
+    $ rand_idx = renpy.random.randint(0,len(fish_logic.triggers)-1)
     
     call fish_qte_setup(react_time, max_time, 0.01, fish_logic.triggers[rand_idx])
 
