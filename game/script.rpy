@@ -38,7 +38,7 @@ init python:
                     self.change += 1
                     self.fishspots.append(FISHSPOT_WEEDS)
                     new_loc = FISHSPOT_WEEDS
-                elif FISH_SEA_HORSE == outcome and not self.has_weeds_fish:
+                elif FISH_GHOTI == outcome and not self.has_weeds_fish:
                     self.has_weeds_fish = True
                     self.change += 1
                     self.fishspots.append(FISHSPOT_OPENWATER)
