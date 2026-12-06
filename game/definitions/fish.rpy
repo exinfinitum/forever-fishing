@@ -173,22 +173,22 @@ init python:
     )
     
     # Junk
-    Fish(
-        _("Shonk"),
-        _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form."),
-        TYPE_JUNK,
-        1,
-        [AREA_OPEN_WATER],
-        Image("fish/taiyaki.png") # TODO: image req'd
-    ) 
-    Fish(
-        _("Booty"),
-        _("A sunken wooden chest, ostensibly full of treasure. Upon opening it, however, it appears that whatever this chest once contained is now forever lost to Davy Jones' locker, and now only seaweed and barnacles remain."),
-        TYPE_JUNK,
-        1,
-        [AREA_OPEN_WATER],
-        Image("fish/taiyaki.png") # TODO: image req'd
-    ) 
+    # Fish(
+    #     _("Shonk"),
+    #     _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form."),
+    #     TYPE_JUNK,
+    #     1,
+    #     [AREA_OPEN_WATER],
+    #     Image("fish/taiyaki.png") # image req'd
+    # ) 
+    # Fish(
+    #     _("Booty"),
+    #     _("A sunken wooden chest, ostensibly full of treasure. Upon opening it, however, it appears that whatever this chest once contained is now forever lost to Davy Jones' locker, and now only seaweed and barnacles remain."),
+    #     TYPE_JUNK,
+    #     1,
+    #     [AREA_OPEN_WATER],
+    #     Image("fish/taiyaki.png") # image req'd
+    # ) 
     JUNK_BOOT = Fish(
                     _("Boot"),
                     _("An old, water-worn piece of footwear. Useless, and definitely a questionable 'booty'. No doubt, a relic of an age when anglers were much more careless with their trash."),
@@ -197,51 +197,51 @@ init python:
                     [AREA_DOCKS, AREA_WEEDS, AREA_OPEN_WATER],
                     Image("fish/boot.png")
                 ) 
-    Fish(
-        _("Bass"),
-        _("A waterlogged electric bass. Found in the weeds as it softly played a smooth jazz bass line"),
+    # Fish(
+    #     _("Bass"),
+    #     _("A waterlogged electric bass. Found in the weeds as it softly played a smooth jazz bass line"),
+    #     TYPE_JUNK,
+    #     1,
+    #     [AREA_WEEDS],
+    #     Image("fish/taiyaki.png") # image req'd
+    # ) 
+    JUNK_FISH_CRACKER = Fish(
+        _("Fish Cracker"),
+        _("A soggy, discarded cheese-flavored fish-shaped cracker. It is said that their creators remember..."),
         TYPE_JUNK,
         1,
         [AREA_WEEDS],
-        Image("fish/taiyaki.png") # TODO: image req'd
+        Image("fish/fish_cracker.png")
     ) 
-    Fish(
-        _("Fish Crackers"),
-        _("A discarded bag of cheese-flavored fish-shaped crackers. It is said that their creators remember..."),
-        TYPE_JUNK,
-        1,
-        [AREA_WEEDS],
-        Image("fish/taiyaki.png") # TODO: image req'd
-    ) 
-    Fish(
+    JUNK_SEAWEED = Fish(
         _("Seaweed"),
         _("Not actually weed, but rather a kind of algae. Occasionally used in food, but more often than not just annoys anglers by stealing their baits...like it has with yours just now."),
         TYPE_JUNK,
         1,
         [AREA_WEEDS],
-        Image("fish/taiyaki.png") # TODO: image req'd
+        Image("fish/seaweed.png")
     ) 
-    Fish(
-        _("Danish Dorsalfins"),
-        _("Discarded bag of a popular fish shaped candy, but from a different country."),
-        TYPE_JUNK,
-        1,
-        [AREA_DOCKS],
-        Image("fish/taiyaki.png") # TODO: image req'd
-    ) 
-    Fish(
-        _("Bucket"),
-        _("An abandoned metal bucket, probably once used to hold fish. If only it was full of fish..."),
-        TYPE_JUNK,
-        1,
-        [AREA_DOCKS],
-        Image("fish/taiyaki.png") # TODO: image req'd
-    )
-    Fish(
+    # Fish(
+    #     _("Danish Dorsalfins"),
+    #     _("Discarded bag of a popular fish shaped candy, but from a different country."),
+    #     TYPE_JUNK,
+    #     1,
+    #     [AREA_DOCKS],
+    #     Image("fish/taiyaki.png") # image req'd
+    # ) 
+    # Fish(
+    #     _("Bucket"),
+    #     _("An abandoned metal bucket, probably once used to hold fish. If only it was full of fish..."),
+    #     TYPE_JUNK,
+    #     1,
+    #     [AREA_DOCKS],
+    #     Image("fish/taiyaki.png") # image req'd
+    # )
+    JUNK_PHISH = Fish(
         _("Phishing scam"),
         _("Your credit card has been compromised! Please call 419-555-6969 and tell the operator your bank account number, PIN, password, full name, date of birth, social security number, and mother's maiden name."),
         TYPE_JUNK,
         1,
         [AREA_DOCKS],
-        Image("fish/taiyaki.png") # TODO: image req'd
+        Image("fish/phish.png")
     )
