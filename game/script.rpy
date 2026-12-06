@@ -28,7 +28,7 @@ init python:
                     self.lures.append(lure)
             
             if outcome.kind == TYPE_SPECIAL:
-                if FISH_DOCKSPECIAL == outcome:
+                if FISH_FISH_FLOPS == outcome:
                     self.has_dock_fish = True
                     self.spots.append(FISHSPOT_WEEDS)
 

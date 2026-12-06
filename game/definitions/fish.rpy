@@ -5,7 +5,7 @@ init python:
 
     AREA_DOCKS = 0
     AREA_WEEDS = 1
-    AREA_OCEAN = 2
+    AREA_OPEN_WATER = 2
 
     TYPE_NORMIE = 0
     TYPE_SPECIAL = 1
@@ -27,15 +27,21 @@ init python:
             if kind != TYPE_JUNK:
                 all_journal_fish.append(self)
 
-    # Normie fish
-    FISH_SUNFISH = Fish(_("Sunfish"), _("TBD 1"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/sunfish.png"))
-    FISH_BASS = Fish(_("Bass"), _("TBD 2"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/bass.png"))
-    FISH_PIKE = Fish(_("Pike"), _("TBD 3"), TYPE_NORMIE, 10, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
+    # Dock fish
+    # Normie
+    FISH_BLUEGILL = Fish(_("Bluegill"), _("This round bodied panfish is found in many freshwater ecosystems in the central and eastern United States. In gets its name from the deep blue spot on it gill cover. They come in many vibrant colors."), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bluegill.png"))
+    FISH_BASS = Fish(_("Bass"), _("A common freshwater fish that is frequently caught for sport. Not known for its musical talents, nor any ability to make noise for that matter. What, did you think that this was some kind of instrument?"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bass.png"))
+    FISH_PIKE = Fish(_("Pike"), _("TODO -- writers req'd"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/taiyaki.png")) # TODO: image -- designer req'd
+    # Special
+    FISH_FISH_FLOPS = Fish(_("Fish Flops"), _("A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."), TYPE_SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png")) # TODO: image -- artist req'd
+    
+    # Weeds fish
+    # Normie
+    # Special
 
-    # Special fish
-    FISH_DOCKSPECIAL = Fish(_("Dock Special"), _("TBD 4"), TYPE_SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png"))
-    
-    
+    # Open Water fish
+    # Normie
+    # Special
     
     
     # Junk
@@ -44,7 +50,7 @@ init python:
         _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form. Despite technically being a plush toy, most people treat it as not only alive, but a valued member of one's found family."),
         TYPE_JUNK,
         1,
-        [AREA_OCEAN],
+        [AREA_OPEN_WATER],
         Image("fish/taiyaki.png")
     ) 
     Fish(
@@ -52,7 +58,7 @@ init python:
         _("A sunken wooden chest, ostensibly full of treasure. Upon opening it, however, it appears that whatever this chest once contained is now forever lost to Davy Jones' locker, and now only seaweed and barnacles remain."),
         TYPE_JUNK,
         1,
-        [AREA_OCEAN],
+        [AREA_OPEN_WATER],
         Image("fish/taiyaki.png")
     ) 
     JUNK_BOOT = Fish(
@@ -60,7 +66,7 @@ init python:
                     _("An old, water-worn piece of footwear. Useless, and definitely a questionable 'booty'. No doubt, a relic of an age when anglers were much more careless with their trash."),
                     TYPE_JUNK,
                     1,
-                    [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN],
+                    [AREA_DOCKS, AREA_WEEDS, AREA_OPEN_WATER],
                     Image("fish/boot.png")
                 ) 
     Fish(
