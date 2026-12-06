@@ -34,6 +34,11 @@ init python:
 
     # Special fish
     FISH_DOCKSPECIAL = Fish(_("Dock Special"), _("TBD 4"), TYPE_SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png"))
+    
+    
+    
+    
+    # Junk
     Fish(
         _("Shonk"),
         _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form. Despite technically being a plush toy, most people treat it as not only alive, but a valued member of one's found family."),
@@ -50,14 +55,14 @@ init python:
         [AREA_OCEAN],
         Image("fish/taiyaki.png")
     ) 
-    Fish(
-        _("Boot"),
-        _("An old, water-worn piece of footwear. Useless, and definitely a questionable 'booty'. No doubt, a relic of an age when anglers were much more careless with their trash."),
-        TYPE_JUNK,
-        1,
-        [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN],
-        Image("fish/taiyaki.png")
-    ) 
+    JUNK_BOOT = Fish(
+                    _("Boot"),
+                    _("An old, water-worn piece of footwear. Useless, and definitely a questionable 'booty'. No doubt, a relic of an age when anglers were much more careless with their trash."),
+                    TYPE_JUNK,
+                    1,
+                    [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN],
+                    Image("fish/taiyaki.png")
+                ) 
     Fish(
         _("Bass"),
         _("A waterlogged elecrtic bass. Found in the weeds as it softly played a smooth jazz bass line"),
@@ -97,4 +102,6 @@ init python:
         1,
         [AREA_DOCKS],
         Image("fish/taiyaki.png")
-    ) 
+    )
+
+    
