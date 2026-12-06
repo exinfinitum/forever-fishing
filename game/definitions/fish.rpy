@@ -61,8 +61,8 @@ init python:
         10, 
         [AREA_DOCKS], 
         Image("fish/koi.png"),
-        int(899*0.60),
-        int(733*0.60)
+        int(899*0.50),
+        int(733*0.50)
     )
     # Special
     FISH_FISH_FLOPS = Fish( # TODO: image req'd
@@ -149,8 +149,8 @@ init python:
         100, 
         [AREA_OPEN_WATER], 
         Image("fish/turbofish.png"),
-        int(1920*0.15),
-        int(1080*0.15)
+        int(1920*0.30),
+        int(1080*0.30)
     )
     
     # Junk

@@ -1056,47 +1056,64 @@ screen sc_journal(page, journal_state):
 
     if page >= 1:
         textbutton "{size=60}← Previous" text_color "#000" action Return(page-1):
+            background ("#ffbdff")
             xpos 1050
             ypos 100
     else:
         textbutton "{size=60}← Previous" text_color "#888":
+            # background ("#ffd6ff")
             xpos 1050
             ypos 100
 
     if page < len(journal_state)-1:
         textbutton "{size=60}Next →" text_color "#000" action Return(page+1):
+            background ("#ffbdff")
             xpos 1500
             ypos 100
     else:
         textbutton "{size=60}Next →" text_color "#888":
+            # background ("#ffd6ff")
             xpos 1500
             ypos 100
 
     textbutton "{size=70}Close Journal" text_color "#000" action Return(-1):
+        background ("#ff94ff")
         xpos 1150
         ypos 270
 
-    # TODO: journal still shifting with variations in img size, desc size, etc
     frame:
-        background "bg/journal.png"
-        vbox:
-            xsize 600
-            xpos 320
-            ypos 80
-            if journal_state[page].fish is None:
-                text "this is the journal cover"
-            else:
+        if journal_state[page].fish is None:
+            background "journal/almanack_found.png"
+        else:
+            background "journal/journal_page_transparent.png"
+            vbox:
+                xpos 320
+                ypos 80
                 $ fish_obj = journal_state[page].fish
-                add fish_obj.img xsize fish_obj.img_x ysize fish_obj.img_y xpos 0.0 ypos 0.3
                 vbox:
-                    xpos 220
-                    ypos 150
+                    # fish pic
+                    xanchor 0
+                    yanchor 0
+                    xminimum 600
+                    xmaximum 600 
+                    yminimum 400
+                    ymaximum 400
+                    add fish_obj.img:
+                        xsize fish_obj.img_x 
+                        ysize fish_obj.img_y 
+                        xalign 0.5 
+                        yalign 0.5
+                vbox:
+                    # fish name
+                    xalign 0.5
+                    ypos 0
                     $ fish_name_caps = fish_obj.name.upper()
                     text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
                 vbox:
+                    # fish desc
                     xsize 550
                     xpos 100
-                    ypos 200
+                    ypos 30
                     text "{size=40}[fish_obj.desc]" color "#000"
 
 # used to select between available lures
