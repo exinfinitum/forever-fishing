@@ -55,15 +55,24 @@ init python:
     LOGIC_HARD = FishLogic(25, 0.5, 0.5, TRIGGERS_RAND)
 
 
-label fish_minigame(fish_attempt, player_exp, fish_logic=LOGIC_MEDIUM):
+label fish_minigame(fish_attempt, player_exp):
     image rodreel = Image("images/rodreel.png") 
     scene rodreel
     
     $ outcome = 1
     $ num_hit = 0
     $ num_miss = 0
-
     $ allowed_misses = 2
+
+    if fish_attempt.exp < 10:
+        $ fish_logic = LOGIC_JUNK
+    elif fish_attempt.exp < 25:
+        $ fish_logic = LOGIC_EASY
+    elif fish_attempt.kind == TYPE_SPECIAL:
+        $ fish_logic = LOGIC_HARD
+    else:
+        $ fish_logic = LOGIC_MEDIUM
+
     $ seq_num = fish_logic.seq_num
     $ react_time = fish_logic.react_time
     $ max_time = fish_logic.max_time
