@@ -23,14 +23,21 @@ init python:
         def handle_outcome(self, outcome : Fish, all_lures):
             self.exp += outcome.exp
             
+            new_lure = False
+            new_loc = False
+
             for lure in all_lures:
                 if self.exp >= lure.min_exp and lure not in self.lures:
                     self.lures.append(lure)
+                    new_lure = True
             
             if outcome.kind == TYPE_SPECIAL:
                 if FISH_FISH_FLOPS == outcome:
                     self.has_dock_fish = True
                     self.spots.append(FISHSPOT_WEEDS)
+                    new_loc = True
+
+            return new_lure, new_loc
 
     
     player = PlayerState()
@@ -60,12 +67,12 @@ init python:
     
 
 
-define journal_opened = False
-define current_journal_page = 0
+default journal_opened = False
+default current_journal_page = 0
 
 # Catch pool variables
-define fish_spot_idx = 0
-define fish_lure_idx = 0
+default fish_spot_idx = 0
+default fish_lure_idx = 0
 
 
 # The game starts here.
@@ -109,19 +116,17 @@ label fishing_loop:
         npc "You didn't get any bites"
         jump fishing_loop
     
-    window hide  # Hide the window and quick menu while in game
     $ bb_menu = False
 
-    call screen fishgame(fish_attempt, player.exp)
+    call fish_minigame(fish_attempt, player.exp)
 
     $ bb_menu = True
-    window show
-
+    
     $ outcome = _return
 
     if type(outcome) is Fish:
         npc "You caught the [outcome.name]"
-        $ player.handle_outcome(outcome, all_lures)
+        $ new_lure, new_loc = player.handle_outcome(outcome, all_lures)
     else:
         npc "It got away..."
 

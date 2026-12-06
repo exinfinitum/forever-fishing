@@ -1,6 +1,6 @@
 init python:
 
-    class FishGameDisplayable(renpy.Displayable):
+    class PongGameDisplayable(renpy.Displayable):
 
         def __init__(self, fish, player_exp):
 
@@ -190,9 +190,9 @@ init python:
             else:
                 raise renpy.IgnoreEvent()
 
-screen fishgame(fish, player_exp):
+screen pong_game(fish, player_exp):
 
-    default game_obj = FishGameDisplayable(fish, player_exp)
+    default game_obj = PongGameDisplayable(fish, player_exp)
 
     # add "fishing-game"
     add Color("#006070")
