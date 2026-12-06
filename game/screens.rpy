@@ -736,16 +736,6 @@ screen preferences():
                         textbutton _("Window") action Preference("display", "window")
                         textbutton _("Fullscreen") action Preference("display", "fullscreen")
 
-                vbox:
-                    style_prefix "check"
-                    label _("Skip")
-                    textbutton _("Unseen Text") action Preference("skip", "toggle")
-                    textbutton _("After Choices") action Preference("after choices", "toggle")
-                    textbutton _("Transitions") action InvertSelected(Preference("transitions", "toggle"))
-
-                ## Additional vboxes of type "radio_pref" or "check_pref" can be
-                ## added here, to add additional creator-defined preferences.
-
             null height (4 * gui.pref_spacing)
 
             hbox:
@@ -1131,10 +1121,6 @@ screen sc_journal(page, journal_state):
                     xpos 100
                     ypos 30
                     text "{size=40}[fish_obj.desc]" color "#000"
-
-# used to select between available lures
-screen sc_lure():
-    pass
 
 screen modal_example():
     modal True

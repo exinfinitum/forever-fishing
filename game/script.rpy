@@ -3,7 +3,7 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define npc = Character("NPC")
+define npc = Character("")
 
 init python:
 
@@ -16,6 +16,7 @@ init python:
             self.exp = 0
             self.lures = [LURE_WORM]
             self.fishspots = [FISHSPOT_DOCK]
+            self.change = 0
             self.has_dock_fish = False
             self.has_weeds_fish = False
             self.has_openwater_fish = False
@@ -34,14 +35,17 @@ init python:
             if outcome.kind == TYPE_SPECIAL:
                 if FISH_FISH_FLOPS == outcome and not self.has_dock_fish:
                     self.has_dock_fish = True
+                    self.change += 1
                     self.fishspots.append(FISHSPOT_WEEDS)
                     new_loc = FISHSPOT_WEEDS
                 elif FISH_SEA_HORSE == outcome and not self.has_weeds_fish:
                     self.has_weeds_fish = True
+                    self.change += 1
                     self.fishspots.append(FISHSPOT_OPENWATER)
                     new_loc = FISHSPOT_OPENWATER
                 elif FISH_TURBO == outcome and not self.has_openwater_fish:
                     self.has_openwater_fish = True
+                    self.change += 1
             return new_lure, new_loc
 
     def pick_fish(eligible):
@@ -80,16 +84,28 @@ default fish_lure = 0
 # The game starts here.
 
 label start:
-
+    
     scene dock
 
-    npc "Placeholder for scene 2 - intro"
+    play music "bg_loop_0.wav" fadein 0.5 loop volume 0.5
 
-    npc "introduce journal"
+    npc "After shoveling snow all winter, I bought my first camera."
+    npc "It's secondhand, but the shop owner assured me it was one of a kind."
+    image camera = Image("images/camera/camera_found.png")
+    show camera_found
 
-    npc "note missing photos for some entries"
+    npc "It came with a fishing journal and a bunch of film!\n\nI will {i}finally{/i} be able to show everyone all the amazing fish I catch."
+    npc "They will have to believe me now!"
 
-    scene
+    hide camera_found
+
+    if not journal_opened:
+        npc "It looks like the previous owner of this journal was making their own fishing almanack."
+        npc "There's lots of fish details in here...\n\nBut also some {b}missing photos!{/b}"
+        call journal
+
+        npc "It would be a shame to leave it unfinished.\n\nI hope I have enough film to get shots of all the missing fish!"
+    scene    
 
     jump fishing_loop
 
@@ -98,17 +114,18 @@ label start:
 
 label fishing_loop:
 
-    if player.has_weeds_fish:
-        scene map_3
-    elif player.has_dock_fish:
+    stop music fadeout 0.5
+    if player.change == 1:
+        play music "bg_loop_1.wav" fadein 1.0 loop volume 0.5
         scene map_2
+    elif player.change == 2:
+        play music "bg_loop_1.wav" fadein 1.0 loop volume 0.5
+        scene map_3
     else:
+        play music "bg_loop_0.wav" fadein 1.0 loop volume 0.5
         scene map_1
-
-    if not journal_opened:
-        npc "Since this is your first time fishing, you open the journal"
-        call journal
     
+
     call screen fishing_spots(player.fishspots)
     $ fish_spot_idx = _return
     $ chosen_spot = all_spots[fish_spot_idx]
