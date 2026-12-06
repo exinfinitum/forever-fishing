@@ -18,9 +18,9 @@ init python:
 
             all_spots.append(self)
 
-    FISHSPOT_DOCK = FishSpot(_("Dock"), _("TODO Dock desc -- writers req'd"), AREA_DOCKS, Image("bg/dock.png"))
-    FISHSPOT_WEEDS = FishSpot(_("Weeds"), _("TODO Weeds desc -- writers req'd"), AREA_OPEN_WATER, Image("bg/weeds.png"))
-    FISHSPOT_OPENWATER = FishSpot(_("Open Water"), _("TODO Open Water desc -- writers req'd"), AREA_WEEDS, Image("bg/open-water.png"))
+    FISHSPOT_DOCK = FishSpot(_("Dock"), _("TODO Dock desc req'd"), AREA_DOCKS, Image("bg/dock.png"))
+    FISHSPOT_WEEDS = FishSpot(_("Weeds"), _("TODO Weeds desc req'd"), AREA_OPEN_WATER, Image("bg/weeds.png"))
+    FISHSPOT_OPENWATER = FishSpot(_("Open Water"), _("TODO Open Water desc req'd"), AREA_WEEDS, Image("bg/open-water.png"))
 
     # put fish into locations
     # TODO: programmatically generate this table from the fish definitions
@@ -32,25 +32,40 @@ init python:
                 (FISH_KOI, 10),
                 (JUNK_BOOT, 10)
             ],
-            LURE_LURE2 : [
+            LURE_CRANKBAIT : [
                 (FISH_BASS, 20), 
                 (FISH_BLUEGILL, 20), 
                 (FISH_KOI, 20),
                 (JUNK_BOOT, 5)
             ],
-            LURE_LURE3 : [
+            LURE_HOOK : [
                 (FISH_BLUEGILL, 10),
                 (FISH_FISH_FLOPS, 10)
             ]
         },
         FISHSPOT_WEEDS: {
-            LURE_WORM: [],
-            LURE_LURE2: [],
-            LURE_LURE3: []
+            LURE_WORM: [
+                (FISH_PUFFER, 10)
+            ],
+            LURE_SHINY_SPINNER: [
+                (FISH_CARP, 10),
+                (FISH_MUSKIE, 10)
+            ],
+            LURE_CARROT: [
+                (FISH_SEA_HORSE, 10)
+            ]
         },
         FISHSPOT_OPENWATER: {
-            LURE_WORM: [],
-            LURE_LURE2: [],
-            LURE_LURE3: []
+            LURE_WORM: [
+                (FISH_SOLE, 10),
+                (FISH_SMELT, 10)
+            ],
+            LURE_WIGGLER_JIG: [
+                (FISH_SOLE, 10),
+                (FISH_MARLIN, 10)
+            ],
+            LURE_CRANKBAIT: [
+                (FISH_TURBO, 10)
+            ]
         }
     }
