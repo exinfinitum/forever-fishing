@@ -51,7 +51,7 @@ init python:
                 (FISH_MUSKIE, 10)
             ],
             LURE_CARROT: [
-                (FISH_SEA_HORSE, 10)
+                (FISH_GHOTI, 10)
             ]
         },
         FISHSPOT_OPENWATER: {

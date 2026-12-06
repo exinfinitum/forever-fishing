@@ -65,51 +65,68 @@ init python:
         int(733*0.50)
     )
     # Special
-    FISH_FISH_FLOPS = Fish( # TODO: image req'd
+    FISH_FISH_FLOPS = Fish(
         _("Fish Flops"), 
         _("A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."), 
         TYPE_SPECIAL, 
         30, 
         [AREA_DOCKS], 
-        Image("fish/fishflops.png")
+        Image("fish/fishflops.png"),
+        int(1474*0.35),
+        int(1002*0.35)
     )
     
     # Weeds fish
     # Normie
-    FISH_CARP = Fish( # TODO: image req'd
+    FISH_CARP = Fish(
         _("Grass Carp"), 
         _("An herbivorous freshwater fish, Grass Carp laze about in the weeds as their prey is abundent and stuck in place. They have been used by New Zealand as aquatic weed control. Effective against Rock type"), 
         TYPE_NORMIE, 
         20, 
         [AREA_WEEDS], 
-        Image("fish/grass_carp.png")
+        Image("fish/grass_carp.png"),
+        int(3300*0.15),
+        int(2550*0.15)
     )
-    FISH_MUSKIE = Fish( # TODO: image req'd
+    FISH_MUSKIE = Fish(
         _("Tiger Muskie"), 
         _("This quick growing predator is a hybrid of a Muskellunge and Northen Pike. Combining the strong feeding drive of the Pike with the size and power of a Muskie, Tiger Muskies are favored by sports fisherfolks for the difficulty of the catch."), 
         TYPE_NORMIE, 
         30, 
         [AREA_WEEDS], 
-        Image("fish/muskie.png")
+        Image("fish/muskie.png"),
+        int(3300*0.15),
+        int(2550*0.15)
     )
-    FISH_PUFFER = Fish( # TODO: image req'd
+    FISH_PUFFER = Fish(
         _("Pufferfish"), 
         _("This fish has beak-like teeth to chomp through the shells of slams, crabs, and other invertebrates. They puff up by rapidly swallowing water to get too big to eat."), 
         TYPE_NORMIE, 
         20, 
         [AREA_WEEDS], 
-        Image("fish/pufferfish.png")
+        Image("fish/pufferfish.png"),
+        int(3300*0.15),
+        int(2550*0.15)
     )
     # Special
-    FISH_SEA_HORSE = Fish( # TODO: image req'd
-        _("Sea Horse"), 
-        _("After leaving show business, Edward P. Horse took up snorkeling as a hobby."), 
+    FISH_GHOTI = Fish(
+        _("Ghoti"),
+        _("While most laypeople would contend that this is not a fish, the general consensus of scientists is that this is, in fact, a fish. The fact that you caught this, that it is a living creature that dwells in water, and in fact exists due to enouGH wOmen in moTIon, proves that point."), 
         TYPE_SPECIAL, 
-        100, 
+        10,
         [AREA_WEEDS], 
-        Image("fish/mysteryfish.png")
+        Image("fish/ghoti.png"),
+        int(3300*0.15),
+        int(2550*0.15)
     )
-    # FISH_GHOTI = Fish(_("Ghoti"), _("While most laypeople would contend that this is not a fish, the general consensus of scientists is that this is, in fact, a fish. The fact that you caught this, that it is a living creature that dwells in water, and in fact exists due to enouGH wOmen in moTIon, proves that point."), TYPE_SPECIAL, 10, [AREA_WEEDS], Image("fish/mysteryfish.png")) # image req'd. backup since we already have Sea Horse for Weeds special fish
+    # FISH_SEA_HORSE = Fish(
+    #     _("Sea Horse"), 
+    #     _("After leaving show business, Edward P. Horse took up snorkeling as a hobby."),
+    #     TYPE_SPECIAL,
+    #     100,
+    #     [AREA_WEEDS],
+    #     Image("fish/mysteryfish.png")
+    # ) # image req'd. backup since we already have Ghoti for Weeds special fish
 
     # Open Water fish
     # Normie
@@ -123,13 +140,15 @@ init python:
         int(1139*0.40),
         int(769*0.40)
     )
-    FISH_MARLIN = Fish( # TODO: image req'd
+    FISH_MARLIN = Fish(
         _("Marlin"), 
         _("A sleek bodied ocean predator, Marlin are able to reach speeds of up to 25 mph! Their dorsal fin is shaped like a sail. This helps reduce drag and steady their sword like bill when hunting."), 
         TYPE_NORMIE, 
         100, 
         [AREA_OPEN_WATER], 
-        Image("fish/marlin.png")
+        Image("fish/marlin.png"),
+        int(3300*0.15),
+        int(2550*0.15)
     )
     FISH_SMELT = Fish(
         _("Smelt"), 
@@ -138,8 +157,8 @@ init python:
         10, 
         [AREA_OPEN_WATER], 
         Image("fish/smelt.png"),
-        int(1493*0.25),
-        int(532*0.25) # TODO fix dim
+        int(3300*0.15),
+        int(2550*0.15)
     )
     # Special
     FISH_TURBO = Fish(
