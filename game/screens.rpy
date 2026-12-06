@@ -1057,7 +1057,7 @@ screen sc_lures(all_lures):
 
 
 # Used to inspect FishDex
-screen sc_journal(page, journal_state):
+screen sc_journal(page, journal_state, change):
     tag menu
 
     if page >= 1:
@@ -1089,13 +1089,68 @@ screen sc_journal(page, journal_state):
 
     frame:
         if journal_state[page].fish is None:
-            background "journal/almanack_found.png"
+            background "journal/journal_found.png"
         else:
-            background "journal/journal_page_transparent.png"
+            if change == 3:
+                background "journal/journal_3.png"
+            elif change == 2:
+                background "journal/journal_2.png"
+            elif change == 1:
+                background "journal/journal_1.png"
+            else:
+                background "journal/journal_0.png"
             vbox:
                 xpos 320
                 ypos 80
                 $ fish_obj = journal_state[page].fish
+                vbox:
+                    # fish pic
+                    xanchor 0
+                    yanchor 0
+                    xminimum 600
+                    xmaximum 600 
+                    yminimum 400
+                    ymaximum 400
+                    add fish_obj.img:
+                        xsize fish_obj.img_x 
+                        ysize fish_obj.img_y 
+                        xalign 0.5 
+                        yalign 0.5
+                vbox:
+                    # fish name
+                    xalign 0.5
+                    ypos 0
+                    $ fish_name_caps = fish_obj.name.upper()
+                    text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
+                vbox:
+                    # fish desc
+                    xsize 550
+                    xpos 100
+                    ypos 30
+                    text "{size=40}[fish_obj.desc]" color "#000"
+
+
+screen sc_catch(fish_obj, change):
+    tag menu
+    textbutton "{size=70}Close Journal" text_color "#000" action Return(-1):
+        background ("#ff94ff")
+        xpos 1050
+        ypos 270
+    frame:
+        if fish_obj is None:
+            background "journal/journal_found.png"
+        else:
+            if change == 3:
+                background "journal/journal_3.png"
+            elif change == 2:
+                background "journal/journal_2.png"
+            elif change == 1:
+                background "journal/journal_1.png"
+            else:
+                background "journal/journal_0.png"
+            vbox:
+                xpos 320
+                ypos 80
                 vbox:
                     # fish pic
                     xanchor 0

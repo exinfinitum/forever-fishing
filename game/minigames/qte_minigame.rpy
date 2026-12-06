@@ -12,12 +12,12 @@ label qte_start:
 
     
 
-    call qte_setup(active_time, active_time, 0.01, renpy.random.choice(arr_keys), renpy.random.randint(1, 9) * 0.1, renpy.random.randint(1, 9) * 0.1)
+    call qte_setup(active_time, active_time, 0.01, renpy.random.choice(arr_keys), renpy.random.randint(1, 9) * 0.1, renpy.random.randint(1, 9) * 0.1) from _call_qte_setup
     # "Function Call" - see label qte_setup for detail on "function"
     # in the above, I randomly select a key from a previously defined set of keys (arr_keys), and randomise the location
 
     while cont == 1:
-        call qte_setup(active_time, active_time, 0.01, renpy.random.choice(arr_keys), renpy.random.randint(1, 9) * 0.1, renpy.random.randint(1, 9) * 0.1)
+        call qte_setup(active_time, active_time, 0.01, renpy.random.choice(arr_keys), renpy.random.randint(1, 9) * 0.1, renpy.random.randint(1, 9) * 0.1) from _call_qte_setup_1
         # to repeat the qte events until it is missed
 
     # play sound "sounds/miss.mp3"

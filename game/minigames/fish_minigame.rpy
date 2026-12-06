@@ -55,9 +55,15 @@ init python:
     LOGIC_HARD = FishLogic(25, 0.5, 0.5, TRIGGERS_RAND)
 
 
-label fish_minigame(fish_attempt, player_exp):
-    image rodreel = Image("images/rodreel/rodreel.png") 
-    show rodreel
+label fish_minigame(fish_attempt, player_exp, change):
+    if change == 3:
+        show rodreel_3
+    elif change == 2:
+        show rodreel_2
+    elif change == 1:
+        show rodreel_1
+    else:
+        show rodreel_0
     
     $ outcome = 1
     $ num_hit = 0
@@ -78,12 +84,12 @@ label fish_minigame(fish_attempt, player_exp):
     $ max_time = fish_logic.max_time
     $ rand_idx = renpy.random.randint(0,len(fish_logic.triggers)-1)
     
-    call fish_qte_setup(react_time, max_time, 0.01, fish_logic.triggers[rand_idx])
+    call fish_qte_setup(react_time, max_time, 0.01, fish_logic.triggers[rand_idx]) from _call_fish_qte_setup
 
     # repeat qte until number of inputs is reached or 3 misses
     while num_hit < seq_num and num_miss < allowed_misses:
         
-        call fish_qte_setup(react_time, max_time, 0.01, fish_logic.triggers[rand_idx])
+        call fish_qte_setup(react_time, max_time, 0.01, fish_logic.triggers[rand_idx]) from _call_fish_qte_setup_1
         $ outcome = _return
 
         if outcome == 1:
@@ -91,6 +97,15 @@ label fish_minigame(fish_attempt, player_exp):
         else:
             $ num_miss += 1
         $ rand_idx = renpy.random.randint(0,3)
+
+    if change == 3:
+        hide rodreel_3
+    elif change == 2:
+        hide rodreel_2
+    elif change == 1:
+        hide rodreel_1
+    else:
+        hide rodreel_0
 
     if num_miss < allowed_misses:
         return fish_attempt
