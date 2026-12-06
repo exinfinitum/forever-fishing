@@ -24,7 +24,8 @@ init python:
 
     # put fish into locations
     # TODO: programmatically generate this table from the fish definitions
-    catch_table = {
+
+default catch_table = {
         FISHSPOT_DOCK : {
             LURE_WORM: [
                 (FISH_BASS, 10), 

@@ -224,8 +224,8 @@ label ending:
     npc "What I do know is that I have found all the fishes out there.\n\nThe entire underwater world is here to explore."
     npc "I am going to stop writing now, I have fish things to do!" 
 
-    npc "FIN"
     window hide
+    call screen sc_credits()
     
     return
 
