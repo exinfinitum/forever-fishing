@@ -1177,6 +1177,22 @@ screen sc_catch(fish_obj, change):
                     ypos 30
                     text "{size=40}[fish_obj.desc]" color "#000"
 
+screen sc_camera(change):
+    tag menu
+    textbutton "{size=70}Put away camera" text_color "#000" action Return(-1):
+        background ("#ff94ff")
+        xpos 1250
+        ypos 670
+    frame:
+        if change == 3:
+            background "camera/camera_3.png"
+        elif change == 2:
+            background "camera/camera_2.png"
+        elif change == 1:
+            background "camera/camera_1.png"
+        else:
+            background "camera/camera_0.png"
+
 screen modal_example():
     modal True
 
