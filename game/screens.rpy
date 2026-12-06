@@ -1078,37 +1078,8 @@ screen sc_journal(page, journal_state):
             
             textbutton "Return" action Return(-1)
 
-# scene 5
+# used to select between available lures
 screen sc_lure():
-    pass
-
-# scenes 6 (cast), 9 (fail) 
-screen sc_fish_zoom():
-    pass
-
-# scene 7
-screen sc_fish_game():
-    pass
-
-# scene 8
-screen sc_fish_update():
-    pass
-
-# scene 9
-screen sc_fish_success(fish):
-    # fish types are "normie", "special", "ultimate"
-    pass
-
-# scene 10 - might be conditional on scene 9
-screen sc_catch_special():
-    pass
-
-# scene 11 - might be conditional on scene 9
-screen sc_catch_ultimate():
-    pass
-
-# scene 12
-screen sc_credits():
     pass
 
 screen modal_example():
