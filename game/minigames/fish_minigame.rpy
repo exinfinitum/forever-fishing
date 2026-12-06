@@ -56,7 +56,7 @@ init python:
 
 
 label fish_minigame(fish_attempt, player_exp):
-    image rodreel = Image("images/rodreel.png") 
+    image rodreel = Image("images/rodreel/rodreel.png") 
     show rodreel
     
     $ outcome = 1
