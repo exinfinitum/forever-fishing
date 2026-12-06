@@ -148,7 +148,7 @@ label fishing_loop:
             npc "It is a really foggy day. I think I will start at the docks."
     
 
-    call screen fishing_spots(player.fishspots)
+    call screen sc_fishing_spots(player.fishspots)
     $ fish_spot_idx = _return
     $ chosen_spot = all_spots[fish_spot_idx]
     
