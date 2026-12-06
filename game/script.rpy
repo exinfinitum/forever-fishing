@@ -179,7 +179,11 @@ label fishing_loop:
         else:
             play music "bg_loop_0.wav" fadein 0.5 loop volume 0.5
     
-        npc "You caught the [outcome.name]"
+        if outcome.kind == TYPE_JUNK:
+            npc "Aww, it was just junk!"
+        else:
+            npc "I caught a fish!"
+
         call screen sc_catch(outcome, player.change)
         
         if new_loc: 
