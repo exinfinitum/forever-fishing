@@ -179,7 +179,11 @@ label fishing_loop:
         else:
             play music "bg_loop_0.wav" fadein 0.5 loop volume 0.5
     
-        npc "You caught the [outcome.name]"
+        if outcome.kind == TYPE_JUNK:
+            npc "Aww, it was just junk!"
+        else:
+            npc "I caught a fish!"
+
         call screen sc_catch(outcome, player.change)
         
         if new_loc: 
@@ -205,7 +209,7 @@ label journal:
     $ page = current_journal_page
     while page != -1:
         $ current_journal_page = page
-        call screen sc_journal(page, journal_state, player.change)
+        call screen sc_journal(page, journal_state, player)
         $ page = _return
     return
 
