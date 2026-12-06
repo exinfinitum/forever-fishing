@@ -32,10 +32,11 @@ init python:
                 (FISH_KOI, 10)
             ],
             LURE_CRANKBAIT : [
-                (FISH_BASS, 20), 
-                (FISH_BLUEGILL, 20), 
-                (FISH_KOI, 20),
-                (JUNK_BOOT, 5)
+                (FISH_BASS, 10), 
+                (FISH_BLUEGILL, 10), 
+                (FISH_KOI, 10),
+                (JUNK_BOOT, 5),
+                (JUNK_FISH_CRACKER, 5)
             ],
             LURE_HOOK : [
                 (JUNK_BOOT, 8),
@@ -48,6 +49,9 @@ init python:
                 (JUNK_FISH_CRACKER, 5),
                 (JUNK_SEAWEED, 5)
             ],
+            LURE_HOOK : [
+                (JUNK_SEAWEED, 5)
+            ],
             LURE_SHINY_SPINNER: [
                 (FISH_CARP, 10),
                 (FISH_MUSKIE, 10),
@@ -55,7 +59,8 @@ init python:
                 (JUNK_SEAWEED, 5)
             ],
             LURE_CARROT: [
-                (FISH_GHOTI, 10)
+                (FISH_GHOTI, 10),
+                (JUNK_FISH_CRACKER, 5)
             ]
         },
         FISHSPOT_OPENWATER: {
@@ -64,13 +69,20 @@ init python:
                 (FISH_SMELT, 10),
                 (JUNK_PHISH, 10)
             ],
+            LURE_HOOK : [
+                (JUNK_PHISH, 5)
+            ],
+            LURE_SHINY_SPINNER: [
+                (JUNK_PHISH, 5)
+            ],
             LURE_WIGGLER_JIG: [
                 (FISH_SOLE, 10),
                 (FISH_MARLIN, 10),
                 (JUNK_PHISH, 5)
             ],
             LURE_CRANKBAIT: [
-                (FISH_TURBO, 10)
+                (FISH_TURBO, 10),
+                (JUNK_PHISH, 10)
             ]
         }
     }

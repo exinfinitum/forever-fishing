@@ -127,7 +127,7 @@ label fishing_loop:
         scene map_2
         if not weeds_visit:
             $ weeds_visit = True
-            npc "These pictures are so cool!" 
+            npc "That picture turned out great!" 
             npc "The old-timers at the bait shop asked where I caught my fish.\nI didn't want to tell them.\nI don't really know why. Maybe when I show them the next batch of pictures."
             npc "I am going to see what is lurking in the weeds today.\n\nI have brought extra supplies with how thirsty I have been feeling lately."
             npc "The fog has moved out a bit.\n\nI hope to get better lighting today!"
