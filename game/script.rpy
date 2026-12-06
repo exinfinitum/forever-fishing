@@ -7,14 +7,65 @@ define npc = Character("NPC")
 
 init python:
 
-    pass
+    class PlayerState(object):
+        """
+        A class to track the player's current state
+        """
+
+        def __init__(self):
+            self.exp = 0
+            self.lures = [LURE_WORM]
+            self.fishspots = [FISHSPOT_DOCK]
+            self.has_dock_fish = False
+            self.has_weeds_fish = False
+            self.has_openwater_fish = False
+
+        def handle_outcome(self, outcome : Fish, all_lures):
+            self.exp += outcome.exp
+            
+            for lure in all_lures:
+                if self.exp >= lure.min_exp and lure not in self.lures:
+                    self.lures.append(lure)
+            
+            if outcome.kind == TYPE_SPECIAL:
+                if FISH_DOCKSPECIAL == outcome:
+                    self.has_dock_fish = True
+                    self.spots.append(FISHSPOT_WEEDS)
+
+    
+    player = PlayerState()
+
+    def pick_fish(eligible):
+        if len(eligible) < 1:
+            return None
+
+        # add up all catchable weights
+        sum_weights = 0
+        for (fish, weight) in eligible:
+            sum_weights += weight
+
+        # pick the fish
+        pick = renpy.random.randint(1, sum_weights)
+
+        # find the fish
+        current_weight = 0;
+        for (fish, weight) in eligible:
+            if current_weight + weight > pick:
+                return fish
+            current_weight += weight
+        
+        return None
+
+
+    
+
 
 define journal_opened = False
 define current_journal_page = 0
 
 # Catch pool variables
 define fish_spot_idx = 0
-define fish_lure = 0
+define fish_lure_idx = 0
 
 
 # The game starts here.
@@ -50,17 +101,27 @@ label fishing_loop:
     scene expression chosen_spot.bg_image
     npc "You chose spot [chosen_spot.name]"
 
+    # TODO choose lure
+    $ chosen_lure = LURE_WORM
+
+    $ fish_attempt = pick_fish(catch_table[chosen_spot][chosen_lure])
+    if fish_attempt is None:
+        npc "You didn't get any bites"
+        jump fishing_loop
+    
     window hide  # Hide the window and quick menu while in game
     $ bb_menu = False
 
-    call screen fishgame
+    call screen fishgame(fish_attempt, player.exp)
 
     $ bb_menu = True
     window show
 
     $ outcome = _return
-    if outcome:
-        npc "You caught the fish!"
+
+    if type(outcome) is Fish:
+        npc "You caught the [outcome.name]"
+        $ player.handle_outcome(outcome, all_lures)
     else:
         npc "It got away..."
 
@@ -77,13 +138,10 @@ label journal:
         call screen sc_journal(page, journal_state)
         $ page = _return
     return
-    
 
-label fish_game:
-    call screen sc_fish_game
 
 label ending:
-    npc "We look forward to seeing what you create with Ren'Py. Have fun!"
+    npc "FIN"
     window hide
     
     return

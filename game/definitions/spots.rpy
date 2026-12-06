@@ -42,5 +42,15 @@ init python:
                 (FISH_SUNFISH, 10),
                 (FISH_DOCKSPECIAL, 10)
             ]
+        },
+        FISHSPOT_WEEDS: {
+            LURE_WORM: [],
+            LURE_LURE2: [],
+            LURE_LURE3: []
+        },
+        FISHSPOT_OPENWATER: {
+            LURE_WORM: [],
+            LURE_LURE2: [],
+            LURE_LURE3: []
         }
     }

@@ -2,9 +2,12 @@ init python:
 
     class FishGameDisplayable(renpy.Displayable):
 
-        def __init__(self):
+        def __init__(self, fish, player_exp):
 
             renpy.Displayable.__init__(self)
+
+            self.fish = fish
+            self.player_exp = player_exp
 
             # The sizes of some of the images.
             self.PADDLE_WIDTH = 12
@@ -181,27 +184,23 @@ init python:
             # If we have a winner, return him or her. Otherwise, ignore
             # the current event.
             if self.winner is not None:
-                return self.winner
+                if self.winner:
+                    return self.fish
+                return False
             else:
                 raise renpy.IgnoreEvent()
 
-screen fishgame():
+screen fishgame(fish, player_exp):
 
-    default game_obj = FishGameDisplayable()
+    default game_obj = FishGameDisplayable(fish, player_exp)
 
     # add "fishing-game"
     add Color("#006070")
 
     add game_obj
 
-    text "Player":
+    text "Fishing EXP: [game_obj.player_exp]":
         xpos 240
-        xanchor 0.5
-        ypos 25
-        size 40
-
-    text "Eileen":
-        xpos (1280 - 240)
         xanchor 0.5
         ypos 25
         size 40
