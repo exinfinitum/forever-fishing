@@ -1,25 +1,5 @@
 # Fish types
 
-## Boot (Normie)
-
-Location: Anywhere
-
-"An old, water-worn piece of footwear. Useless, and definitely a questionable "booty". A garbage fish, if you could call it one. No doubt, a relic of an age when anglers were much more careless with their trash."
-
-Appearance: An old, decayed boot.
-
-Lures: Anything.
-
-## Bootfish (Normie)
-
-Location: Anywhere
-
-"An aquatic creature shaped like old footwear, and definitely not something to put on one's feet. Smells terrible though. Butchers love them, but not as food items."
-
-Appearance: A boot-shaped fish.
-
-Lures: Anything.
-
 ## Bass (Normie)
 
 Location: Anywhere except the ocean
@@ -39,26 +19,6 @@ Location: Anywhere
 Appearance: An ordinary salmon fish.
 
 Lures: Worms, crankbait.
-
-## Phish (Normie)
-
-Location: Weeds, maybe Ocean
-
-"Formally known as a phone fish. It is said that they lurk in places far away from others, and utilize their radio communication abilities to deceive people into handing over their personal information, which they then give to others unknown with nefarious intent. Those who have done so have found their money or identities stolen."
-
-Appearance: A fish shaped like an old corded phone, complete with cord. Either that or a login screen.
-
-Lures: Anything shiny, preferably golden. Spoon/blade type lures. "Is said to be most attracted to spoon or blade type lures, because of their resemblance to coinage. Never underestimate a phish's appetite for money."
-
-## Soft shork (special?)
-
-Location: Ocean
-
-"A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form."
-
-Appearance: A blahaj.
-
-Lures: Crankbait. "Is said to be most attracted to small vials or pills; failing that, jerk or crank bait adequately suffices."
 
 ## Turbofish (special)
 
@@ -88,15 +48,7 @@ Location: Ocean
 
 Appearance: a small bundle of smelt, silver dart like fish
 
-Lures: Net, spoons
-
-## Bass, Guitar (junk)
-
-Location: Weeds
-
-"A waterlogged elecrtic bass. Found in the weeds as they softly played a smooth jazz bass line"
-
-Lure : Any
+Lures: Net, spoon
 
 ## Sea Horse (Special)
 
@@ -117,16 +69,6 @@ Location: Ocean
 Appearance: A sole, brown mottled flatfish
 
 Lure: Worms, wiggler jigs
-
-## Danish Dorselfins (junk)
-
-Location: Docks
-
-"Discarded bag of a popular fish shaped candy, but from a different country"
-
-Appearance: A bag of totally not Swedish Fish
-
-Lure: Any
 
 ## Fish flops (special)
 
@@ -197,23 +139,3 @@ Location: Ocean
 Appearance: Normal marlin, with blue/white(silver) contrast coloring. Mayby a wizards hat?
 
 Lure: Biggest one we got
-
-## Treasure Chest (Junk)
-
-Location: Ocean
-
-"An old pirates chest full of gold. Who needs gold? I want fish!"
-
-Appearnce: Chest with many doubloons
-
-Lure: Any
-
-## Tin Can (Junk)
-
-Location: Docks
-
-"Ah beans, and old rusty can. Littering is not cool. The fish don't have hands to pick it up"
-
-Appearance: A rusty can of beans
-
-Lure: Any
