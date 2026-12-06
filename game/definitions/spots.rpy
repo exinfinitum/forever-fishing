@@ -29,13 +29,13 @@ init python:
             LURE_WORM: [
                 (FISH_BASS, 10), 
                 (FISH_BLUEGILL, 20), 
-                (FISH_PIKE, 10), 
+                (FISH_KOI, 10),
                 (JUNK_BOOT, 10)
             ],
             LURE_LURE2 : [
                 (FISH_BASS, 20), 
                 (FISH_BLUEGILL, 20), 
-                (FISH_PIKE, 20), 
+                (FISH_KOI, 20),
                 (JUNK_BOOT, 5)
             ],
             LURE_LURE3 : [

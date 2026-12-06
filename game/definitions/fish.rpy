@@ -16,32 +16,42 @@ init python:
         Represents a catchable Fish
         """
 
-        def __init__(self, name, desc, kind, exp, areas_found_in, img):
+        def __init__(self, name, desc, kind, exp, areas_found_in, img, img_x=300, img_y=300):
             self.name = name
             self.desc = desc
             self.kind = kind
             self.exp = exp
-            self.img = img
             self.areas_found_in = areas_found_in
+            self.img = img
+            self.img_x = img_x
+            self.img_y = img_y
 
             if kind != TYPE_JUNK:
                 all_journal_fish.append(self)
 
     # Dock fish
     # Normie
-    FISH_BLUEGILL = Fish(_("Bluegill"), _("This round bodied panfish is found in many freshwater ecosystems in the central and eastern United States. In gets its name from the deep blue spot on it gill cover. They come in many vibrant colors."), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bluegill.png"))
-    FISH_BASS = Fish(_("Bass"), _("A common freshwater fish that is frequently caught for sport. Not known for its musical talents, nor any ability to make noise for that matter. What, did you think that this was some kind of instrument?"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bass.png"))
-    FISH_PIKE = Fish(_("Pike"), _("TODO -- writers req'd"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/taiyaki.png")) # TODO: image -- designer req'd
+    FISH_BLUEGILL = Fish(_("Bluegill"), _("This round bodied panfish is found in many freshwater ecosystems in the central and eastern United States. In gets its name from the deep blue spot on it gill cover. They come in many vibrant colors."), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bluegill.png"), int(700*0.50), int(511*0.50))
+    FISH_BASS = Fish(_("Bass"), _("A common freshwater fish that is frequently caught for sport. Not known for its musical talents, nor any ability to make noise for that matter. What, did you think that this was some kind of instrument?"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/bass.png"), int(716*0.75), int(250*0.75))
+    FISH_KOI = Fish(_("Koi"), _("A beautiful (and historically accurate) orange and blue Kōhaku. One of the varieties of the carp specie that have been bred since the Middle Ages"), TYPE_NORMIE, 10, [AREA_DOCKS], Image("fish/koi.png"))
     # Special
     FISH_FISH_FLOPS = Fish(_("Fish Flops"), _("A fish wearing beach footwear. How this fish managed to grow the appendages needed to stuff them into the flip-flops, let alone walk along the bottom of the water with them, we may never know. Perhaps it occurred over millions of years and countless generations, and in another million years we may one day see their descendants walking on land."), TYPE_SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png")) # TODO: image -- artist req'd
     
     # Weeds fish
     # Normie
+    # 1
+    # 2
+    # 3
     # Special
+    # 1
 
     # Open Water fish
     # Normie
+    # 1
+    # 2
+    # 3
     # Special
+    # 1
     
     
     # Junk
