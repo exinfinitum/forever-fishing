@@ -46,7 +46,8 @@ init python:
                 elif FISH_TURBO == outcome and not self.has_openwater_fish:
                     self.has_openwater_fish = True
                     self.change += 1
-            return new_lure, new_loc
+                    new_loc = True
+            return (new_lure, new_loc)
 
     def pick_fish(eligible):
         if len(eligible) < 1:
@@ -170,18 +171,20 @@ label fishing_loop:
     $ outcome = _return
 
     if type(outcome) is Fish:
-        $ new_lure, new_loc = player.handle_outcome(outcome, all_lures)
+        $ (new_lure, new_loc) = player.handle_outcome(outcome, all_lures)
         
         npc "You caught the [outcome.name]"
         call screen sc_catch(outcome, player.change)
         
-        if new_lure:
-            npc "You unlocked a new lure!"
-        elif new_loc: 
-            npc "You unlocked a new fishing location"
+        if new_loc: 
+            call screen sc_camera(player.change)
         
         if player.has_openwater_fish:
             jump ending
+        
+        if new_lure:
+            npc "I'm ready to try some new lures!"
+
 
     else:
         npc "It got away..."
