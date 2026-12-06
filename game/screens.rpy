@@ -1061,7 +1061,7 @@ screen sc_journal(page, journal_state, change):
     tag menu
 
     if page >= 1:
-        textbutton "{size=60}← Previous" text_color "#000" action Return(page-1):
+        textbutton "{size=60}← Previous" text_color "#000" action (Play("sound", "audio/sfx/journal.mp3"), Return(page-1)):
             background ("#ffbdff")
             xpos 1050
             ypos 100
@@ -1072,7 +1072,7 @@ screen sc_journal(page, journal_state, change):
             ypos 100
 
     if page < len(journal_state)-1:
-        textbutton "{size=60}Next →" text_color "#000" action Return(page+1):
+        textbutton "{size=60}Next →" text_color "#000" action (Play("sound", "audio/sfx/journal.mp3"), Return(page+1)):
             background ("#ffbdff")
             xpos 1500
             ypos 100
