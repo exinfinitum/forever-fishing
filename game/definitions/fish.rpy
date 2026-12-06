@@ -71,7 +71,7 @@ init python:
         TYPE_SPECIAL, 
         30, 
         [AREA_DOCKS], 
-        Image("fish/mysteryfish.png")
+        Image("fish/fishflops.png")
     )
     
     # Weeds fish
@@ -82,7 +82,7 @@ init python:
         TYPE_NORMIE, 
         20, 
         [AREA_WEEDS], 
-        Image("fish/taiyaki.png")
+        Image("fish/grass_carp.png")
     )
     FISH_MUSKIE = Fish( # TODO: image req'd
         _("Tiger Muskie"), 
@@ -90,15 +90,15 @@ init python:
         TYPE_NORMIE, 
         30, 
         [AREA_WEEDS], 
-        Image("fish/taiyaki.png")
+        Image("fish/muskie.png")
     )
     FISH_PUFFER = Fish( # TODO: image req'd
-        _("Puffer Fish"), 
+        _("Pufferfish"), 
         _("This fish has beak-like teeth to chomp through the shells of slams, crabs, and other invertebrates. They puff up by rapidly swallowing water to get too big to eat."), 
         TYPE_NORMIE, 
         20, 
         [AREA_WEEDS], 
-        Image("fish/taiyaki.png")
+        Image("fish/pufferfish.png")
     )
     # Special
     FISH_SEA_HORSE = Fish( # TODO: image req'd
@@ -129,9 +129,9 @@ init python:
         TYPE_NORMIE, 
         100, 
         [AREA_OPEN_WATER], 
-        Image("fish/taiyaki.png")
+        Image("fish/marlin.png")
     )
-    FISH_SMELT = Fish( # TODO: image -- look up Creative Commons license attribution, or make custom
+    FISH_SMELT = Fish(
         _("Smelt"), 
         _("These small silvery fish a common in the North American Great Lakes. Some species live most of their lives in the ocean, retuning to freshwater to spawn"), 
         TYPE_NORMIE, 
@@ -139,7 +139,7 @@ init python:
         [AREA_OPEN_WATER], 
         Image("fish/smelt.png"),
         int(1493*0.25),
-        int(532*0.25)
+        int(532*0.25) # TODO fix dim
     )
     # Special
     FISH_TURBO = Fish(
