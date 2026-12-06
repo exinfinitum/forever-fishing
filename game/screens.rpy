@@ -1051,6 +1051,18 @@ screen fishing_spots(found_spots):
 
 
 # Used to inspect FishDex
+transform pos_journal_entry_pic:
+    xalign 0.25
+    yalign 0.30
+
+transform pos_journal_entry_name:
+    xalign 0.25
+    yalign 0.50
+
+transform pos_journal_entry_desc:
+    xalign 0.25
+    yalign 0.65
+
 screen sc_journal(page, journal_state):
     tag menu
     frame:
