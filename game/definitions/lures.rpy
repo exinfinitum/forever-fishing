@@ -19,6 +19,8 @@ init python:
 
     
     LURE_WORM = Lure(_("Worm"), _("A basic and effective worm"), 0)
-    LURE_LURE2 = Lure(_("Lure 2"), _("TBD 2"), 30)
-    LURE_LURE3 = Lure(_("Lure 3"), _("TBD 3"), 100)
-
+    LURE_HOOK = Lure(_("Hook"), _("TODO desc"), 30)
+    LURE_CRANKBAIT = Lure(_("Crankbait"), _("TODO desc"), 100)
+    LURE_SHINY_SPINNER = Lure(_("Shiny Spinner"), _("TODO desc"), 30)
+    LURE_CARROT = Lure(_("Carrot"), _("TODO desc"), 100)
+    LURE_WIGGLER_JIG = Lure(_("Wiggler Jig"), _("TODO desc"), 30)
