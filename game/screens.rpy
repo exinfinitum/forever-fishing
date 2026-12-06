@@ -286,11 +286,21 @@ style bb_button_text:
 screen main_navigation():
 
     textbutton _("") action Start(): # clickable "YES" to start game!
-        # background "#fff"
+        # background "#000"
         xpos 1395
         ypos 135
         xsize 150
         ysize 80
+
+    if renpy.variant("pc"):
+        ## The quit button is banned on iOS and unnecessary on Android and
+        ## Web.
+        textbutton _("") action Quit(confirm=not main_menu): # clickable "NO" to quit game :c
+            # background "#fff"
+            xpos 1580
+            ypos 135
+            xsize 125
+            ysize 80
 
     vbox:
         style_prefix "navigation"
