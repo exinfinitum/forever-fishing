@@ -1057,8 +1057,10 @@ screen sc_lures(all_lures):
 
 
 # Used to inspect FishDex
-screen sc_journal(page, journal_state, change):
+screen sc_journal(page, journal_state, player_state):
     tag menu
+
+    $ change = player_state.change
 
     if page >= 1:
         textbutton "{size=60}← Previous" text_color "#000" action (Play("sound", "audio/sfx/journal.mp3"), Return(page-1)):
@@ -1111,11 +1113,31 @@ screen sc_journal(page, journal_state, change):
                     xmaximum 600 
                     yminimum 400
                     ymaximum 400
-                    add fish_obj.img:
-                        xsize fish_obj.img_x 
-                        ysize fish_obj.img_y 
-                        xalign 0.5 
-                        yalign 0.5
+                    if fish_obj.kind != TYPE_SPECIAL:
+                        add fish_obj.img:
+                            xsize fish_obj.img_x 
+                            ysize fish_obj.img_y 
+                            xalign 0.5 
+                            yalign 0.5
+                    elif FISH_FISH_FLOPS == fish_obj and player_state.has_dock_fish:
+                        add fish_obj.img:
+                            xsize fish_obj.img_x 
+                            ysize fish_obj.img_y 
+                            xalign 0.5 
+                            yalign 0.5
+                    elif FISH_GHOTI == fish_obj and player_state.has_weeds_fish:
+                        add fish_obj.img:
+                            xsize fish_obj.img_x 
+                            ysize fish_obj.img_y 
+                            xalign 0.5 
+                            yalign 0.5
+                    elif FISH_TURBO == fish_obj and player_state.has_openwater_fish:
+                        add fish_obj.img:
+                            xsize fish_obj.img_x 
+                            ysize fish_obj.img_y 
+                            xalign 0.5 
+                            yalign 0.5
+                        
                 vbox:
                     # fish name
                     xalign 0.5

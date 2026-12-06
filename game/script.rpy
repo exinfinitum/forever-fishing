@@ -205,7 +205,7 @@ label journal:
     $ page = current_journal_page
     while page != -1:
         $ current_journal_page = page
-        call screen sc_journal(page, journal_state, player.change)
+        call screen sc_journal(page, journal_state, player)
         $ page = _return
     return
 
