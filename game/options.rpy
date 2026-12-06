@@ -30,7 +30,27 @@ define config.version = "1.0"
 ## triple-quotes, and leave a blank line between paragraphs.
 
 define gui.about = _p("""
+Welcome to Fishing Forever! This is a fishing game based around catching rare, whimsical fish and taking pictures of them for your journal. As you work your way around the lake, you will be able to choose your lure to try and catch different fish.
+
+The fishing mechanic is a qte mini game played with your arrow keys. Match the pattern to land the catch! Gain FishXP to unlock more lures and unlock new areas after catching the special fish.
+
+Sit back, enjoy the waves, tunes, and fish to your hearts content!
+
 """)
+
+define gui.credits = """
+{b}TEAM ODDBALL OPTION:{/b}
+Cyanphibian (they/them) - PROGRAMMER / PROJECT MANAGER
+Synthwave_Ash (she/her) - WRITER
+WithoutYogurt (she/they) - AUDIO
+Viotechnix (they/them) - PROGRAMMER
+Lily of the Midnight Sun (she/her) - WRITER
+Zeekayart (she/her) - DESIGNER / ARTIST
+
+{i}SPECIAL THANKS TO:{/i}
+@KYO62045 for the hyper realistic photo of the fish flops
+papiersam/r_sami for the QTE Tutorial on LemmaSoft forum 
+"""
 
 
 ## A short name for the game used for executables and directories in the built

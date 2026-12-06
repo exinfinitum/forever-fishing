@@ -608,6 +608,22 @@ screen about():
 
             text _("Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]")
 
+screen sc_credits():
+
+    tag menu
+
+    ## This use statement includes the game_menu screen inside this one. The
+    ## vbox child is then included inside the viewport inside the game_menu
+    ## screen.
+    frame:
+        background "images/bg/end_splash.png"
+
+        vbox:
+            ypos 0
+            textbutton "{size=+3}[gui.credits!t]\n" text_color "#000" text_outlines [ (2, "#FFF", 0, 0) ]
+
+            # textbutton _("Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]")  text_color "#000" text_outlines [ (2, "#fff", 0, 0) ]
+
 
 style about_label is gui_label
 style about_label_text is gui_label_text
