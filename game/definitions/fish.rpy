@@ -34,7 +34,67 @@ init python:
 
     # Special fish
     FISH_DOCKSPECIAL = Fish(_("Dock Special"), _("TBD 4"), TYPE_SPECIAL, 10, [AREA_DOCKS], Image("fish/mysteryfish.png"))
-
-    # Junk fish
-    JUNK_BOOT = Fish("Boot", "Boot desc", TYPE_JUNK, 1, [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN], Image("fish/taiyaki.png"))
-
+    Fish(
+        _("Shonk"),
+        _("A soft, almost cuddly and adorable thing despite its resemblance to a fearsome oceanic predator. Often adopted by those who enjoy receiving, or who have taken efforts to transform into a more suitable form. Despite technically being a plush toy, most people treat it as not only alive, but a valued member of one's found family."),
+        TYPE_JUNK,
+        1,
+        [AREA_OCEAN],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Booty"),
+        _("A sunken wooden chest, ostensibly full of treasure. Upon opening it, however, it appears that whatever this chest once contained is now forever lost to Davy Jones' locker, and now only seaweed and barnacles remain."),
+        TYPE_JUNK,
+        1,
+        [AREA_OCEAN],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Boot"),
+        _("An old, water-worn piece of footwear. Useless, and definitely a questionable 'booty'. No doubt, a relic of an age when anglers were much more careless with their trash."),
+        TYPE_JUNK,
+        1,
+        [AREA_DOCKS, AREA_WEEDS, AREA_OCEAN],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Bass"),
+        _("A waterlogged elecrtic bass. Found in the weeds as it softly played a smooth jazz bass line"),
+        TYPE_JUNK,
+        1,
+        [AREA_WEEDS],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Fish Crackers"),
+        _("A discarded bag of cheese-flavored fish-shaped crackers. It is said that their creators remember..."),
+        TYPE_JUNK,
+        1,
+        [AREA_WEEDS],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Seaweed"),
+        _("Not actually weed, but rather a kind of algae. Occasionally used in food, but more often than not just annoys anglers by stealing their baits...like it has with yours just now."),
+        TYPE_JUNK,
+        1,
+        [AREA_WEEDS],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Danish Dorsalfins"),
+        _("Discarded bag of a popular fish shaped candy, but from a different country."),
+        TYPE_JUNK,
+        1,
+        [AREA_DOCKS],
+        Image("fish/taiyaki.png")
+    ) 
+    Fish(
+        _("Bucket"),
+        _("An abandoned metal bucket, probably once used to hold fish. If only it was full of fish..."),
+        TYPE_JUNK,
+        1,
+        [AREA_DOCKS],
+        Image("fish/taiyaki.png")
+    ) 
