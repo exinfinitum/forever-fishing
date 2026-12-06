@@ -1051,44 +1051,59 @@ screen fishing_spots(found_spots):
 
 
 # Used to inspect FishDex
-transform pos_journal_entry_pic:
-    xalign 0.25
-    yalign 0.30
+# transform pos_journal_entry_pic: # ignored presently...
+#     xalign 1.0
+#     yalign 0.3
 
 transform pos_journal_entry_name:
-    xalign 0.25
-    yalign 0.50
+    # xpos 210
+    xalign 0.9
+    ypos 100
 
 transform pos_journal_entry_desc:
-    xalign 0.25
-    yalign 0.65
+    xalign 0.2
+    ypos 180
 
 screen sc_journal(page, journal_state):
     tag menu
     frame:
         background "bg/journal.png"
         vbox:
+            xsize 600
+            # ysize 500
+            xpos 320
+            ypos 80
             if journal_state[page].fish is None:
                 text "this is the journal cover"
             else:
                 $ fish_obj = journal_state[page].fish
-                text "this is journal page [page] about [fish_obj.name]"
                 vbox:
-                    add fish_obj.img xsize 400 ysize 300
-                    text "[fish_obj.desc]"
-
+                    add fish_obj.img xsize 400 ysize 300 xpos 0.2 ypos 0
+                    $ fish_name_caps = fish_obj.name.upper()
+                    text "{size=50}{b}[fish_name_caps]{/b}" color "#000" at pos_journal_entry_name
+                    text "{size=40}[fish_obj.desc]" at pos_journal_entry_desc
             
             if page >= 1:
-                textbutton "Back" action Return(page-1)
+                textbutton "{size=40}← Previous" text_color "#000" action Return(page-1):
+                    xpos 10
+                    ypos 500
             else:
-                textbutton "Back" text_color "#888"
+                textbutton "{size=40}← Previous" text_color "#888":
+                    xpos 10
+                    ypos 500
             
             if page < len(journal_state)-1:
-                textbutton "Forward" action Return(page+1)
+                textbutton "{size=40}Next →" text_color "#000" action Return(page+1):
+                    xpos 480
+                    ypos 420
             else:
-                textbutton "Forward" text_color "#888"
+                textbutton "{size=40}Next →" text_color "#888":
+                    xpos 480
+                    ypos 420
             
-            textbutton "Return" action Return(-1)
+            textbutton "{size=50}Close Journal" text_color "#000" action Return(-1):
+                xpos 150
+                ypos 320
 
 # used to select between available lures
 screen sc_lure():
