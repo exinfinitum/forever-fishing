@@ -65,6 +65,10 @@ label fish_minigame(fish_attempt, player_exp, change):
     else:
         show rodreel_0
     
+    # ACTION!
+    play sound action
+    $ renpy.pause(2, hard=True)
+
     $ outcome = 1
     $ num_hit = 0
     $ num_miss = 0
