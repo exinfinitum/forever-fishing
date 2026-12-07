@@ -246,7 +246,8 @@ screen bb_menu():
             style "bb_menu"
 
             textbutton _("{b}Journal") action Call("journal", from_current=True) text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
-            textbutton _("{b}Save") action ShowMenu("save") text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
+            textbutton _("{b}Preferences") action ShowMenu("preferences") text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
+            textbutton _("{b}About") action ShowMenu("about") text_color "#000" text_outlines [ (1, "#fff", 0, 0) ]
             if renpy.variant("pc"):
                 ## The quit button is banned on iOS and unnecessary on Android and
                 ## Web.
@@ -310,30 +311,8 @@ screen main_navigation():
 
         spacing gui.navigation_spacing
 
-        if not main_menu:
+        # textbutton _("{b}About") action ShowMenu("about") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
 
-            textbutton _("{b}Save") action ShowMenu("save") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        textbutton _("{b}Load") action ShowMenu("load") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        textbutton _("{b}Preferences") action ShowMenu("preferences") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        if not main_menu:
-
-            textbutton _("{b}Main Menu") action MainMenu() text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        textbutton _("{b}About") action ShowMenu("about") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
-
-            ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("{b}Help") action ShowMenu("help") text_color "#fff" text_outlines [ (1, "#000", 0, 0) ]
-
-        if renpy.variant("pc"):
-
-            ## The quit button is banned on iOS and unnecessary on Android and
-            ## Web.
-            textbutton _("{b}Quit") action Quit(confirm=not main_menu) text_color "#fff" text_outlines [ (1, "#000", 0, 0) ] # TODO: move textbutton action to custom location: "NO" (STRETCH: with splash_no.png first?)
 
 screen game_navigation():
 
@@ -345,28 +324,7 @@ screen game_navigation():
 
         spacing gui.navigation_spacing
 
-        if main_menu:
-
-            textbutton _("Start") action Start()
-
-        else:
-
-            textbutton _("Save") action ShowMenu("save")
-
-        textbutton _("Load") action ShowMenu("load")
-
-        textbutton _("Preferences") action ShowMenu("preferences")
-
-        if not main_menu:
-
-            textbutton _("Main Menu") action MainMenu()
-
         textbutton _("About") action ShowMenu("about")
-
-        if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
-
-            ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
 
         if renpy.variant("pc"):
 
@@ -1230,13 +1188,27 @@ screen sc_journal(page, journal_state, player_state):
                     xalign 0.5
                     ypos 0
                     $ fish_name_caps = fish_obj.name.upper()
-                    text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
+                    if fish_obj.kind != TYPE_SPECIAL:
+                        text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
+                    elif FISH_FISH_FLOPS == fish_obj and player_state.has_dock_fish:
+                        text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
+                    elif FISH_GHOTI == fish_obj and player_state.has_weeds_fish:
+                        text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
+                    elif FISH_TURBO == fish_obj and player_state.has_openwater_fish:
+                        text "{size=50}{b}[fish_name_caps]{/b}" color "#000"
                 vbox:
                     # fish desc
                     xsize 550
                     xpos 100
                     ypos 30
-                    text "{size=40}[fish_obj.desc]" color "#000"
+                    if fish_obj.kind != TYPE_SPECIAL:
+                        text "{size=40}[fish_obj.desc]" color "#000"
+                    elif FISH_FISH_FLOPS == fish_obj and player_state.has_dock_fish:
+                        text "{size=40}[fish_obj.desc]" color "#000"
+                    elif FISH_GHOTI == fish_obj and player_state.has_weeds_fish:
+                        text "{size=40}[fish_obj.desc]" color "#000"
+                    elif FISH_TURBO == fish_obj and player_state.has_openwater_fish:
+                        text "{size=40}[fish_obj.desc]" color "#000"
 
 
 screen sc_catch(fish_obj, change):

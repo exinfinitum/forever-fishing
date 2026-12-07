@@ -40,16 +40,17 @@ Sit back, enjoy the waves, tunes, and fish to your hearts content!
 
 define gui.credits = """
 {b}TEAM ODDBALL OPTION:{/b}
-Cyanphibian (they/them) - PROGRAMMER / PROJECT MANAGER
-Synthwave_Ash (she/her) - WRITER
-WithoutYogurt (she/they) - AUDIO
-Viotechnix (they/them) - PROGRAMMER
-Lily of the Midnight Sun (she/her) - WRITER
-Zeekayart (she/her) - DESIGNER / ARTIST
+ - Cyanphibian (they/them)            - PROGRAMMER / PROJECT MANAGER
+ - Synthwave_Ash (she/her)            - WRITER
+ - WithoutYogurt (she/they)           - AUDIO
+ - Viotechnix (they/them)             - PROGRAMMER
+ - Lily of the Midnight Sun (she/her) - WRITER
+ - Zeekayart (she/her)                - DESIGNER / ARTIST
 
 {i}SPECIAL THANKS TO:{/i}
-@KYO62045 for the hyper realistic photo of the fish flops
-papiersam/r_sami for the QTE Tutorial on LemmaSoft forum 
+ - @KYO62045 for the hyper realistic photo of the fish flops
+ - papiersam/r_sami for the QTE Tutorial on LemmaSoft forum
+ - Lady Arcaders for providing us this opportunity!
 """
 
 
@@ -82,7 +83,7 @@ define config.has_voice = False
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-# define config.main_menu_music = "main-menu-theme.ogg"
+# define config.main_menu_music = "audio/bg_loop_0.wav"
 
 
 ## Transitions #################################################################

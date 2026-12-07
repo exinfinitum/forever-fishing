@@ -106,7 +106,7 @@ label start:
     if not journal_opened:
         show journal_found
         npc "It looks like the previous owner of this journal was making their own fishing almanack."
-        npc "There's lots of fish details in here...\n\nBut also some {b}missing photos!{/b}"
+        npc "There's lots of fish details in here...\n\nBut also some {b}empty pages!{/b}"
         hide journal_found
         call journal from _call_journal
         show camera_0
