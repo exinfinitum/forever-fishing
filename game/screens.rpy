@@ -1116,33 +1116,29 @@ screen sc_fishing_spots(found_spots):
                 ypos 720
                 xsize 550
                 ysize 100
-    # frame:
-    #     xsize 640
-    #     xalign .5
-    #     ysize 485
-    #     ypos 30
-    #     viewport:
-    #         vbox:
-    #             for i in found_spots:
-    #                 textbutton _(i.name):
-    #                     xfill True
-    #                     action Return(i.idx)
+    frame:
+        background "#fff"
+        xsize 520
+        xalign .5
+        ysize 50
+        ypos 30
+        text "{size=30}{b}Select a location on the map!{/b}"
 
 # Used to select fishing lure
 screen sc_lures(all_lures): 
     tag menu
 
     frame:
-        xsize 640
+        xsize 600
         xalign .5
-        ysize 485
+        ysize 400
         ypos 30
-        text "{size=30}{b}Select lure{/b}"
+        text "{size=30}{b}Select a lure:{/b}"
         viewport:
             ypos 25
             vbox:
                 for i in all_lures:
-                    textbutton _(i.name):
+                    textbutton _("- [i.name]"):
                         xfill True
                         action Return(i)
 

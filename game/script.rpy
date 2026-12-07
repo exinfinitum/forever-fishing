@@ -217,7 +217,7 @@ label journal:
 label ending:
     stop music fadeout 0.1
     play music "bg_loop_ending.wav" fadein 0.5 loop volume 0.5
-    npc "As I see the last picture developed, I see it in a now point of view."
+    npc "As I see the last picture developed, I see it in a new point of view."
     npc "The want for water, the clumsiness with my hands...."
     npc "I am now the fish in the picture!"
     npc "I don't feel scared, or happy, or really much of anything about it. Seems fishing."
